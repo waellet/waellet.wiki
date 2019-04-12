@@ -19,8 +19,7 @@ Note: This roadmap is still work-in-progress.
 
 - [ ] generate multiple addresses
 - [ ] feature to import private key/seed phrase
-- [ ] broadcast a transaction (similar like myetherwallet - ability to broadcast a signed transaction that doesnt need 
-- [ ] to be spendtx e.g. call contract)
+- [ ] broadcast a transaction (similar like myetherwallet - ability to broadcast a signed transaction that doesnt need to be spendtx e.g. call contract)
 - [ ] switch between different networks (eg. testnet, mainnet)
 - [ ] switch between accounts
 
