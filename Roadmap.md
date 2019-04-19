@@ -18,7 +18,7 @@ Note: This roadmap is still work-in-progress.
 ## Sprint #3 [beta release]
 
 - [ ] generate multiple addresses
-- [ ] feature to import private key/seed phrase
+- [x] feature to import private key/seed phrase
 - [ ] broadcast a transaction (similar like myetherwallet - ability to broadcast a signed transaction that doesnt need to be spendtx e.g. call contract)
 - [x] switch between different networks (eg. testnet, mainnet)
 - [ ] switch between accounts
