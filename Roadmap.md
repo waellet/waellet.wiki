@@ -27,9 +27,9 @@ Note: This roadmap is still work-in-progress.
 ## Sprint #4 [release v1 and start working on v2]
 
 - [ ] bugfixing and improvements after testing
-- [ ] functionality to tip a website
-- [ ] functionality to claim ownership over a website
-- [ ] tip a twitter tweet
+- [ ] functionality to tip a website [work in progress]
+- [ ] functionality to claim ownership over a website [work in progress]
+- [ ] tip a twitter tweet [work in progress]
 - [ ] ui/ux improvements
 - [ ] integration with WeiDex - depends if they are ready till then.*
 
