@@ -17,20 +17,20 @@ Note: This roadmap is still work-in-progress.
 
 ## Sprint #3 [beta release]
 
-- [ ] generate multiple addresses
+- [x] generate multiple addresses
 - [x] feature to import private key/seed phrase
 - [ ] broadcast a transaction (similar like myetherwallet - ability to broadcast a signed transaction that doesnt need to be spendtx e.g. call contract)
 - [x] switch between different networks (eg. testnet, mainnet)
-- [ ] switch between accounts
+- [x] switch between accounts
 
 
 ## Sprint #4 [release v1 and start working on v2]
 
-- [ ] bugfixing and improvements after testing
+- [x] bugfixing and improvements after testing
 - [ ] functionality to tip a website [work in progress]
 - [ ] functionality to claim ownership over a website [work in progress]
 - [ ] tip a twitter tweet [work in progress]
-- [ ] ui/ux improvements
+- [x] ui/ux improvements
 - [ ] integration with WeiDex - depends if they are ready till then.*
 
 ## Sprint #5 [Further improvements]
