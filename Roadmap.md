@@ -19,31 +19,35 @@ Note: This roadmap is still work-in-progress.
 
 - [x] generate multiple addresses
 - [x] feature to import private key/seed phrase
-- [ ] broadcast a transaction (similar like myetherwallet - ability to broadcast a signed transaction that doesnt need to be spendtx e.g. call contract)
 - [x] switch between different networks (eg. testnet, mainnet)
 - [x] switch between accounts
-
 
 ## Sprint #4 [release v1 and start working on v2]
 
 - [x] bugfixing and improvements after testing
+- [x] transaction history
+- [x] tx history filtering
+- [x] ui/ux improvements
 - [ ] functionality to tip a website [work in progress]
 - [ ] functionality to claim ownership over a website [work in progress]
 - [ ] tip a twitter tweet [work in progress]
-- [x] ui/ux improvements
-- [ ] integration with WeiDex - depends if they are ready till then.*
 
 ## Sprint #5 [Further improvements]
 
-- [ ] fungible token balances
-- [ ] aens naming system integration
-- [ ] contracts and accounts
+- [ ] fungible token balances [work in progress]
+- [ ] aens naming system integration [work in progress]
+- [ ] contracts and accounts [work in progress]
 
 ## Sprint #6
 
+- [ ] tipping button
 - [ ] social recovery
 - [ ] key allowances
 - [ ] state channels
 - [ ] oracles
 - [ ] multi factor auth
 - [ ] batch transactions
+
+## More
+
+- [ ] integration with WeiDex - depends if they are ready till then.*
