@@ -9,7 +9,7 @@ Note: This roadmap is still work-in-progress.
 ## Sprint #2 [alpha]
 
 - [x] create a simple extension
-- [x] connect to aeblockchain via the sdk in the extension
+- [x] connect to aeternity blockchain via the sdk in the extension
 - [x] generate wallet functionality
 - [x] basic ui showing the address balance
 - [x] sign a transaction (spendtx)
@@ -28,26 +28,26 @@ Note: This roadmap is still work-in-progress.
 - [x] transaction history
 - [x] tx history filtering
 - [x] ui/ux improvements
-- [ ] functionality to tip a website [work in progress]
-- [ ] functionality to claim ownership over a website [work in progress]
-- [ ] tip a twitter tweet [work in progress]
 
 ## Sprint #5 [Further improvements]
 
-- [ ] fungible token balances [work in progress]
-- [ ] aens naming system integration [work in progress]
-- [ ] contracts and accounts [work in progress]
+- [x] fungible token balances
+- [x] aens naming system integration
+- [x] contracts and accounts
 
 ## Sprint #6
 
+- [ ] functionality to tip a website [work in progress]
+- [ ] functionality to claim ownership over a website [work in progress]
+- [ ] tip a twitter tweet [work in progress]
 - [ ] tipping button
 - [ ] social recovery
+
+## More
+
 - [ ] key allowances
 - [ ] state channels
 - [ ] oracles
 - [ ] multi factor auth
 - [ ] batch transactions
-
-## More
-
 - [ ] integration with WeiDex - depends if they are ready till then.*
