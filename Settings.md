@@ -13,6 +13,6 @@ Feature to change the language of the extension. All language strings are saved 
 This feature allows the user to export the encrypted private key (keystore)
 # Security & Privacy
 ## Privacy Data
-From this section all saved hosts by `Aepp.request.connect()` can be removed. This will lead to requesting connection from all Aepps over again.
+From this section all connected hosts by `Aepp.request.connect()` can be removed. This will lead to requesting connection from all Aepps over again.
 ## Reveal Private Key
 Private key in plain text can be exported from here. The user need to specify the password with which the private key is encrypted. When password is entered the encrypted private key saved in the storage is decrypt with the given password
