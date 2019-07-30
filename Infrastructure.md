@@ -35,3 +35,5 @@ When the user enter the password the encrypted private key stored in the storage
 * If it's decrypted successfully then this means that the user entered correct password and extension redirect to account page.
 * If the private key is not decrypt successfully with the entered password, authentication is not possible and user cannot unlock this wallet
 # Import workflow
+
+_For encrypt and decrypt the private key [argon browser library](https://github.com/antelle/argon2-browser) and Aeternity SDK keystore are used _
