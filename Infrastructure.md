@@ -20,7 +20,7 @@ The workflow of generating wallet is:
 5. After entering the correct order of the phrase, seed (private key) is generated from the mnemonic
 6. The private key is encrypted with the entered password from step 1 
 7. Encrypted private key is stored in the storage of the extension
-8. A flag in the storage is raised, which indicates that the user is logged in
+8. A flag in the storage is raised, indicating that the user is logged in
 
 _For deriving public keys from the created private key [Aeternity HD wallet library](https://github.com/aeternity/hd-wallet-js) is used_
 
