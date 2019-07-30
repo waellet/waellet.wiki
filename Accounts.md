@@ -1,4 +1,4 @@
-In the extension there is 3 types of accounts - waellet accounts, leger accounts and airgap accounts. 
+In the extension there is 3 types of accounts - hdwallet accounts, leger accounts and airgap accounts. 
 In the account page there is info about the selected account - public key, account balance, fiat rate in USD and ERU of the balance, latest 3 transactions.
 
 When visiting Account page polling interval is started which fetch data for transaction on every 2500ms. When selecting different account all information in Account page is change corresponding to the selected account.
@@ -9,7 +9,7 @@ From Account page Send functionality can be accessed. To send tokens to someone 
 let address = await this.sdk.api.getNameEntryByName(this.data.tx.recipientId)
 ```
 Depending of the type of the account which send the token the following 3 workflows are possible:
-## Waellet Account 
+## Hdwallet Account 
 When click the Send button, the extension redirects to sign transaction page. From this page user can confirm or reject the prepared transaction. Also there is option to select custom fee amount. The max fee amount is the max reasonable fee amount. 
 
 The min fee of the transaction is calculated based on the connected network, send amount, transaction type, sender, recipient, etc..
