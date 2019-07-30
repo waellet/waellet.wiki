@@ -1,4 +1,7 @@
 # Fungible tokens
 This feature allows the user to add custom tokens and deploy their own Fungible tokens
 ## Add Fungible Token
-To add Fungible Token you need to specify - address of deployed Fungible token contract, token symbol and token precision. When address is entered method `meta_info` from the contract is called. If response is return the entered address is valid Fungible token contract and the user add this token 
+To add Fungible Token you need to specify - address of deployed Fungible token contract, token symbol and token precision. When address is entered method `meta_info` from the contract is called. If response is return the entered address is valid Fungible token contract and the user can add this token. This feature use [@aeternity/aepp-sdk/es/ae/universal](https://github.com/aeternity/aepp-sdk-js/blob/develop/docs/api/ae/universal.md) to interact with Sophia Smart Contracts
+``` javascript
+this.sdk.contractCallStatic(FUNGIBLE_TOKEN_CONTRACT,address,'meta_info')
+```
