@@ -20,5 +20,6 @@ When click the Send button, the extension redirects to sign transaction page. Fr
 
 The min fee of the transaction is calculated based on the connected network, send amount, transaction type, sender, recipient, etc..
 
-After clicking confirm confirm transaction request send to ledger. When transaction is confirmed from the Ledger, signed tx is returned to the extension. The extension send the signed transaction to the network. If transaction confirmation fails, appropriate error message is shown
+After clicking confirm confirm transaction request send to ledger. When transaction is confirmed from the Ledger, signed tx is returned to the extension. The extension send the signed transaction to the network. If transaction confirmation fails, appropriate error message is shown.
+For more info about Ledger communication [click here](https://github.com/waellet/waellet/wiki/Ledger-Communication)
 ## AirGap Account
