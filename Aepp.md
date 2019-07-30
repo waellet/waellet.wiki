@@ -1,0 +1,94 @@
+When a webpage is opened the extension is injecting an `Aepp` object in it. With this object you can comunicate with the extension - send AE, calling contract methods, etc
+In order for a webpage (assuming but not limited to decentralized application) wants to interact with the waellet extension it needs to perform 2 steps.
+1. First the page should ask the user for confirmation and authorization of the connection.
+Example call for connection authorization:
+
+`Aepp.request.connect()`
+
+Result (promise):
+
+if connection is canceled:
+
+```
+{
+	error: {
+		code: 1,
+		data: {
+			request: {}
+		},
+		message: "Connection canceled"
+	},
+	id: "0effd9f9-0521-4788-9818-ed7d86b0d9b2",
+	jsonrpc: "2.0",
+	method: "aeppMessage",
+	resolve: true
+}
+```
+
+if connection is established:
+```
+{  
+  "id":"452d74d1-a25f-4635-b497-6b5165714108",
+  "jsonrpc":"2.0",
+  "message":"Connection established",
+  "method":"aeppMessage",
+  "resolve":true
+}
+```
+
+2. The page can invoke a transaction signature request from the user like so:
+
+`Aepp.request.sign({recipientId:"ak_2DDLbYBhHcuAzNg5Un853NRbUr8JVjZeMc6mTUpwmiVzA4ic6X", amount: 0.01})`
+
+**Result (promise):**
+
+if transaction is successful:
+
+```
+{
+	id: "b6d75a54-111d-4835-88f3-ba5ff4399285",   
+	jsonrpc: "2.0",   
+	method: "aeppMessage",   
+	params: {   
+	   blockHash: "mh_2WciMwpAMjcC9mwyoP9hUvwJMR8yhGNQdErJxf4WPxcR5n4A8V",    
+	   blockHeight: 116966,    
+	   hash: "th_4rA8txtFUfqxnCCWyepVxUSJ2vr9NETchXN3yP9JcWeCAqVm7",    
+	   tx: {   
+		   amount: "1000000000000000",   
+		   fee: 17900000000000,   
+		   nonce: 699,   
+		   payload: "ba_Xfbg4g==",   
+		   recipientId: "ak_2dY7HSsxH3yGL5j7mNvYYjFGTZwqtLNyoLSSaymn1wLKFSneeQ",   
+		   senderId: "ak_2dY7HSsxH3yGL5j7mNvYYjFGTZwqtLNyoLSSaymn1wLKFSneeQ",   
+		   type: "SpendTx",   
+		   version: 1   
+	   }   
+	},   
+	resolve: true   
+}
+```
+
+If transaction failed appropriate error message is returned
+
+```
+{
+	error: {
+		code: 1, 
+		data: {}, 
+		message: "Transaction rejected by user"
+	},
+	id: "b2f48ff8-38a5-496f-8332-486f91a454c4",
+	jsonrpc: "2.0",
+	method: "aeppMessage",
+	resolve: true
+}
+```
+
+# Contract interaction
+
+For iteracting with smart contract there are two methods available **contractCallStatic** and **contractCall**. The first method is used to call not statefull methods (doesn't modify the state of the contract ) and the second is used to call statefull methods (modify the state of the contract)
+
+## Aepp.request.contractCallStatic
+
+
+## Aepp.request.contractCall
