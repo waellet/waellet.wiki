@@ -134,7 +134,7 @@ Aepp
 **Result (promise):**
 
 If call succeeded result object is return with the information about the transaction. In `decoded` property is the decoded value from `result.returnValue`
-```
+```json
 {
     "decoded": "None",
     "id": "ec21c7f0-2375-4c43-bcd5-5a87259f10f5",
