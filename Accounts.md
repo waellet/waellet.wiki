@@ -4,7 +4,11 @@ In the account page there is info about the selected account - public key, accou
 When visiting Account page polling interval is started which fetch data for transaction on every 2500ms. When selecting different account all information in Account page is change corresponding to the selected account.
 
 # Send
-From Account page Send functionality can be accessed. To send tokens to someone the public key/registered name of the recipient have to specified. There is option for quick choose subaccount address. After entering recipient amount have to selected. Depending of the type of the account which send the token the following 3 workflows are possible:
+From Account page Send functionality can be accessed. To send tokens to someone the public key/registered name of the recipient have to specified. There is option for quick choose subaccount address. After entering recipient, amount have to selected. If recipient is name, not public key method `getNameEntryByName` is called to retrieve which is the public key of this name.
+``` javascript
+let address = await this.sdk.api.getNameEntryByName(this.data.tx.recipientId)
+```
+Depending of the type of the account which send the token the following 3 workflows are possible:
 ## Waellet Account 
 When click the Send button, the extension redirects to sign transaction page. From this page user can confirm or reject the prepared transaction. Also there is option to select custom fee amount. The max fee amount is the max reasonable fee amount. The min fee of the transaction is calculated based on the connected network, send amount, transaction type, sender, recipient, etc..
 After clicking confirm if everything goes right the transaction is send to network
