@@ -193,3 +193,5 @@ Aepp
   params: []
 })
 ```
+**Result (promise):**
+In this method the responses are the same as `contractCallStatic` methods
