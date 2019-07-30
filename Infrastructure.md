@@ -23,6 +23,7 @@ The workflow of generating wallet is:
 7. Encrypted private key is stored in the storage of the extension
 8. A flag in the storage is raised, which indicates that the user is logged in
 
+_For deriving public keys from the created private keys [Aeternity HD wallet library](https://github.com/aeternity/hd-wallet-js) is used_
 
 # Authentication workflow
 If the storage contains encrypted private key there is 2 workflows that can happen:
