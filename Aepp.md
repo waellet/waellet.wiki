@@ -163,10 +163,12 @@ If call failed appropriate error message is returned
 **Example**
 
 ```
-Aepp.request.contractCall({
-	source:"Contract Source Code",
-	address:"Deployed contract address",
-	method:"Contract method",
-	params:[]
+Aepp
+.request
+.contractCall({
+  source: "Contract Source Code",
+  address: "Deployed contract address",
+  method: "Contract method",
+  params: []
 })
 ```
