@@ -5,3 +5,5 @@ To add Fungible Token you need to specify - address of deployed Fungible token c
 ``` javascript
 this.sdk.contractCallStatic(FUNGIBLE_TOKEN_CONTRACT,address,'meta_info')
 ```
+## Deploy Fungible token contract
+This feature allows the user to deploy fungible token. Name, symbol and precision are needed to deploy token. After entering the required values contractCreateTx is made which deploy the contract to the selected Aeternity network
