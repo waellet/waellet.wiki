@@ -194,4 +194,4 @@ Aepp
 })
 ```
 **Result (promise):**
-In this method the responses are the same as `contractCallStatic` methods
+In this method the responses are the same as `contractCallStatic` method
