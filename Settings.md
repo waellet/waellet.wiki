@@ -1,1 +1,10 @@
-Draft
+# General settings
+## Register Name
+With AENS user can be recognized not by public key, but with name similar to domain name. 
+With Register Name feature user can claim name for the particular account. The process of registering name is:
+1. Name Preclaim Transaction with the selected name is send to the network
+2. After preclaiming name, name claim transaction is send. This transaction reserve the name, but the name is not registered yet. 
+3. After the claim transaction is mined the user have to sign name update transaction which finalize registration of the name. 
+Because claim transactions can be slow, after sending claim transaction an interval is started that check if the transaction is mined. When the transaction is mined signing update transaction is required
+# Advanced settings
+# Security & Privacy
