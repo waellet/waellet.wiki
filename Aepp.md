@@ -197,3 +197,13 @@ Aepp
 
 In this method the responses are the same as `contractCallStatic` method
 # Aepp communication workflow
+The communication between  Aepp and Waellet goes as follows:
+1. Content script is injected in every web page (`inject.js`)
+2. Content script exposed Aepp object in the window object of every web page (`aepp.js`)
+3. When method from the Aepp object is called, postmessage with data is send to the content script then message listener is registered which will wait for response. All Aepp methods returns Promise. The promise is resolved when message listener fires. Every Aepp method invocation contains unique identifier.
+4. In content script there is message listener which listen for messages from Aepp. When receive message from Aepp, content script send message to background script `background.js`. Content script wait for response from the background script
+5. In background script based on the method, popup is opened and connection between the background script and the popup is established. Also in background script listener for messages from popup is registered
+6. When some action in popup happen - tx confirm, tx reject, etc... popup send the data to background script
+7. In background script message listener fires and resolves the send message from the content script
+8. In content script when send message action is resolved, the method which invoked the request receives post message
+9. In the Aepp method message listener is fired and if the received request identifier match the created identifier when the method was created, then the Promise is resolved
