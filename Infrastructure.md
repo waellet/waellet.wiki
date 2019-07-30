@@ -1,28 +1,35 @@
-# Used APIs
+# Used APIs and infrastructure
 
-## Aeternity SDK
+## Aeternity SDK 
+
+Waellet is using the [aeternity javascript SDK](https://github.com/aeternity/aepp-sdk-js) for blockchain operations related to transaction building, broadcasting, and smart contract calls. 
 
 ## Aeternity Middleware
 
-## https://etherscamdb.info/api/
-This API is used to detect phishing and scammy websites. When visiting webpage request to API is made with the host of the  visited page. If the API returns response that this host is marked as scammy, the extension redirect to page which explains the possible security risks of visiting this page and allowing the user to continue at own risk
+## Malicious websites tracker
 
-## https://www.coingecko.com/en/api
+The [EtherscamDB API](https://etherscamdb.info/api/) is used to detect phishing and scammy websites. When visiting webpage request to API is made with the host of the visited page. If the API returns a response that this host is marked as scammy, the extension redirect to a page which explains the possible security risks of visiting this page and allowing the user to continue at own risk.
 
+## Market price
 
-# Generating waellet worflow
-When user install extension for first time or delete the data of the extension, there is option to generate new waellet.
-The workflow of generating wallet is:
-1. Enter password with which you can access your wallet after logout, encrypt and decrypt your private key
-2. After entering password 12 word mnemonic phrase is generated using [bip39 library](https://www.npmjs.com/package/@aeternity/bip39)
-3. The mnemonic phrase is showed and the user have to write down the phrase
-4. Then the user need to confirm the phrase by entering it in the same order
-5. After entering the correct order of the phrase, seed (private key) is generated from the mnemonic
-6. The private key is encrypted with the entered password from step 1 
-7. Encrypted private key is stored in the storage of the extension
-8. A flag in the storage is raised, indicating that the user is logged in
+The [CoinGecko API](https://www.coingecko.com/en/api) is used for getting the current market price of a certain token. It provides data such as live pricing, trading volume, tickers, exchanges, historical data, coin info & images, developer & community stats, events, global markets, and more.
 
-_For deriving public keys from the created private key [Aeternity HD wallet library](https://github.com/aeternity/hd-wallet-js) is used_
+# Generating waellet flow
+
+After installing the extension for the first time or after extension data deletion, there is an option to generate a new wallet.
+
+The workflow of generating wallet is as follows:
+
+1. Enter a password with which you can access your wallet after logout, encrypt and decrypt your private key.
+2. After entering a password, 12-word mnemonic phrase is generated using [bip39 library](https://www.npmjs.com/package/@aeternity/bip39)
+3. The mnemonic phrase is showed and the user has to write down the phrase.
+4. The user is asked to confirm the phrase by entering it in the same order as received.
+5. After entering the correct order of the phrase, seed (private key) is generated from the mnemonic.
+6. The private key is encrypted with the entered password from step 1.
+7. The encrypted private key is stored in the storage of the extension.
+8. A flag in the storage is raised, indicating that the user is logged in.
+
+_Library used for deriving public keys from the created private key: [Aeternity HD wallet library](https://github.com/aeternity/hd-wallet-js)_
 
 # Authentication workflow
 
