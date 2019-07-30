@@ -14,7 +14,7 @@ Aepp.request.connect()
 
 if the connection is canceled:
 
-```
+```json
 {
   "error": {
     "code": 1,
@@ -31,7 +31,7 @@ if the connection is canceled:
 ```
 
 if the connection is established:
-```
+```json
 {
   "id": "452d74d1-a25f-4635-b497-6b5165714108",
   "jsonrpc": "2.0",
@@ -64,7 +64,7 @@ Aepp
 
 if the transaction is successful:
 
-```
+```json
 {
   "id": "b6d75a54-111d-4835-88f3-ba5ff4399285",
   "jsonrpc": "2.0",
@@ -90,7 +90,7 @@ if the transaction is successful:
 
 If transaction failed appropriate error message is returned
 
-```
+```json
 {
   "error": {
     "code": 1,
@@ -134,7 +134,7 @@ Aepp
 **Result (promise):**
 
 If the call failed appropriate error message is returned
-```
+```json
 {
   "error": {
     "code": 1,
