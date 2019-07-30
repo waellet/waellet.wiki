@@ -33,6 +33,38 @@ In this case the user is prompt to enter the password with which the private key
 When the user enter the password the encrypted private key stored in the storage is decrypted. 
 * If it's decrypted successfully then this means that the user entered correct password and extension redirect to account page.
 * If the private key is not decrypt successfully with the entered password, authentication is not possible and user cannot unlock this wallet
+
+```
+        +---------------------+
+        |                     |
+        |  storage            |
+        |                     |
+        |    +-----------+    |
+        |    | encrypted |    |
+        |    | keypair   |    |
+        |    +-----+-----+    |
+        |          |          |
+        |          |          |
+        |          |          |
+        |          |          |
+        |          |          |
+        |    +-----v-----+    |
+        |    |   logged  |    |
+     +-------Y   in      N-------+
+     |  |    |   flag    |    |  |
+     |  |    +-----------+    |  |
+     |  |                     |  |
+     |  +---------------------+  +<------+
+     |                           |       |
+     |                           |       |
++----v----+   correct      +-----v----+  |
+| account |   password     | password |  |
+| page    +<---------------Y prompt   N--+
+|         |                |          |
++---------+                +----------+
+
+```
+
 # Import workflow
 ## Import from private key
 ## Import from keystore.json
