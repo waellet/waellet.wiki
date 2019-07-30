@@ -4,7 +4,7 @@ In the account page there is info about the selected account - public key, accou
 When visiting Account page polling interval is started which fetch data for transaction on every 2500ms. When selecting different account all information in Account page is change corresponding to the selected account.
 
 # Send
-From Account page Send functionality can be accessed. To send tokens to someone the public key/registered name of the recipient have to specified. There is option for quick choose subaccount address. After entering recipient, amount have to selected. If recipient is name, not public key method `getNameEntryByName` is called to retrieve which is the public key of this name.
+From Account page Send functionality can be accessed. To send tokens to someone the public key/registered name of the recipient have to specified. There is option for quick choose subaccount address. After entering recipient, amount have to selected. If recipient is name, not public key method `getNameEntryByName` is called to retrieve the public key of this name.
 ``` javascript
 let address = await this.sdk.api.getNameEntryByName(this.data.tx.recipientId)
 ```
