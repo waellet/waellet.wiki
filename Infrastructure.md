@@ -10,7 +10,6 @@ This API is used to detect phishing and scammy websites. When visiting webpage r
 ## https://www.coingecko.com/en/api
 
 
-
 # Generating waellet worflow
 When user install extension for first time or delete the data of the extension, there is option to generate new waellet.
 The workflow of generating wallet is:
