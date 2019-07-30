@@ -42,24 +42,24 @@ When the user enter the password the encrypted private key stored in the storage
         |    +-----------+    |
         |    | encrypted |    |
         |    | keypair   |    |
-        |    +-----+-----+    |
+        |    +-----------+    |
         |          |          |
         |          |          |
         |          |          |
         |          |          |
-        |          |          |
-        |    +-----v-----+    |
+        |          v          |
+        |    +-----------+    |
         |    |   logged  |    |
-     +-------Y   in      N-------+
+     +------ Y   in      N ------+
      |  |    |   flag    |    |  |
      |  |    +-----------+    |  |
      |  |                     |  |
-     |  +---------------------+  +<------+
+     |  +---------------------+  + <-----+
      |                           |       |
-     |                           |       |
-+----v----+   correct      +-----v----+  |
+     v                           |       |
++---------+   correct      +-----v----+  |
 | account |   password     | password |  |
-| page    +<---------------Y prompt   N--+
+| page    | <------------- Y prompt   N -+
 |         |                |          |
 +---------+                +----------+
 
