@@ -25,14 +25,18 @@ The workflow of generating wallet is:
 _For deriving public keys from the created private key [Aeternity HD wallet library](https://github.com/aeternity/hd-wallet-js) is used_
 
 # Authentication workflow
-If the storage contains encrypted private key there is 2 workflows that can happen:
-1. In the storage there is flag, indicating that the user is logged in. In this case when opening the extension the user is redirected directly to account page
-2. In the storage there is no flag, indicating logged in user or the flag equals false. 
-In this case the user is prompt to enter the password with which the private key is encrypted
 
-When the user enter the password the encrypted private key stored in the storage is decrypted. 
-* If it's decrypted successfully then this means that the user entered correct password and extension redirect to account page.
-* If the private key is not decrypt successfully with the entered password, authentication is not possible and user cannot unlock this wallet
+If there is an encrypted private key present in the browser storage:
+
+1. User is already logged in:
+- A flag is raised in the browser storage, indicating that the user is logged in.
+- When opening the extension the user is redirected directly to account page.
+2. User is not logged in, or the flag equals `false` or is there is no flag in the storage.
+- The user is prompted to enter the password used to encrypt the private key.
+
+On user password entry, an attempt to decrypt the encrypted keystore object (containing the public/private keypair) stored in the browser is made. 
+* If it's decrypted successfully, it means that the user entered the correct password, and extension redirects the user to account page.
+* If the keystore is not decrypted successfully with the entered password, authentication is not possible and the user cannot unlock this wallet.
 
 ```
         +---------------------+
