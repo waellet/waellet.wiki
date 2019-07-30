@@ -1,6 +1,8 @@
 When a webpage is opened the extension is injecting an `Aepp` object in it. Using this object, you can communicate with the extension - send AE, calling contract methods, etc
 In order for a webpage (assuming but not limited to decentralized application) wants to interact with the waellet extension it needs to perform 2 steps.
+
 ## Aepp.request.connect
+
 First, the page should ask the user for confirmation and authorization of the connection.
 Example call for connection authorization:
 
@@ -62,7 +64,7 @@ Aepp
 
 **Result (promise):**
 
-if the transaction is successfull:
+if the transaction is successful:
 
 ```json
 {
@@ -88,7 +90,7 @@ if the transaction is successfull:
 }
 ```
 
-If transaction failed appropriate error message is returned
+If the transaction failed appropriate error message is returned
 
 ```json
 {
@@ -106,7 +108,7 @@ If transaction failed appropriate error message is returned
 
 # Contract interaction
 
-For iteracting with smart contract there are two methods available `contractCallStatic` and `contractCall`. The first method is used to call not statefull methods (doesn't modify the state of the contract ) and the second is used to call statefull methods (modify the state of the contract)
+There are two methods available for interacting with а smart contract: `contractCallStatic` and `contractCall`. The first method is used to call non-stateful methods (doesn't modify the state of the contract, or in other words - read-only) and the second is used to call stateful methods (modify the state of the contract, in other words, they are persisting some data on-chain).
 
 ## Aepp.request.contractCallStatic
 
@@ -133,7 +135,7 @@ Aepp
 
 **Result (promise):**
 
-If call succeeded result object is return with the information about the transaction. In `decoded` property is the decoded value from `result.returnValue`
+If the call succeeded, the result object is returned with the information about the transaction. In `decoded` property is the decoded value from `result.returnValue`
 ```json
 {
     "decoded": "None",
@@ -195,15 +197,17 @@ Aepp
 ```
 **Result (promise):**
 
-In this method the responses are the same as `contractCallStatic` method
+In this method, the responses are the same as `contractCallStatic` method
+
 # Aepp communication workflow
-The communication between  Aepp and Waellet goes as follows:
-1. Content script is injected in every web page (`inject.js`)
-2. Content script exposed Aepp object in the window object of every web page (`aepp.js`)
-3. When method from the Aepp object is called, postmessage with data is send to the content script then message listener is registered which will wait for response. All Aepp methods returns Promise. The promise is resolved when message listener fires. Every Aepp method invocation contains unique identifier.
-4. In content script there is message listener which listen for messages from Aepp. When receive message from Aepp, content script send message to background script `background.js`. Content script wait for response from the background script
-5. In background script based on the method, popup is opened and connection between the background script and the popup is established. Also in background script listener for messages from popup is registered
-6. When some action in popup happen - tx confirm, tx reject, etc... popup send the data to background script
+
+The communication between an Aepp and the Waellet goes as follows:
+1. The content script is injected in every web page (`inject.js`).
+2. The content script exposes the Aepp object in the window object of every web page (`aepp.js`).
+3. When method from the Aepp object is called, post message with data is sent to the content script, then a message listener is registered which is waiting for a response. All of the Aepp methods return Promise. The promise is resolved when message listener fires. Every Aepp method invocation contains unique identifier.
+4. In the content script, there is a message listener which listen for messages from Aepp. When receiving a message from Aepp, the content script sends message to the background script `background.js`. The content script is waiting for a response from the background script.
+5. In background script based on the method, a popup is opened and the connection between the background script and the popup is established. Also in background script listener for messages from popup is registered.
+6. When some action in popup happens - e.g. tx confirm, tx reject, the popup sends the data to the background script.
 7. In background script message listener fires and resolves the send message from the content script
 8. In content script when send message action is resolved, the method which invoked the request receives post message
-9. In the Aepp method message listener is fired and if the received request identifier match the created identifier when the method was created, then the Promise is resolved
+9. In the Aepp method, message listener is fired and if the received request identifier match the created identifier when the method was created, then the Promise is resolved.
