@@ -26,3 +26,4 @@ For more info about Ledger communication [click here](https://github.com/waellet
 ## AirGap Account
 
 # Manage Accounts
+## Deriving subaccounts
