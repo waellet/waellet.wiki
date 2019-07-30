@@ -24,3 +24,5 @@ After clicking confirm confirm transaction request send to ledger. When transact
 
 For more info about Ledger communication [click here](https://github.com/waellet/waellet/wiki/Ledger-Communication)
 ## AirGap Account
+
+# Manage Accounts
