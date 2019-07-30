@@ -132,7 +132,8 @@ Aepp
 ```
 
 **Result (promise):**
-It the call succeeded:
+
+It call succeeded:
 ```
 {
     "decoded": "None",
