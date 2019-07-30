@@ -196,3 +196,4 @@ Aepp
 **Result (promise):**
 
 In this method the responses are the same as `contractCallStatic` method
+# Aepp communication workflow
