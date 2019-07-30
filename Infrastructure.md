@@ -29,6 +29,8 @@ If the storage contains encrypted private key there is 2 workflows that can happ
 1. In the storage there is flag, indicating that the user is logged in. In this case when opening the extension the user is redirected directly to account page
 2. In the storage there is no flag, indicating logged in user or the flag equals false. 
 In this case the user is prompt to enter the password with which the private key is encrypted
-When the user enter the password the encrypted private key stored in the storage is decrypted. If it's decrypted successfully then this means that the user entered correct password and extension redirect to account page.
-If the private key is not decrypt successfully with the entered password, authentication is not possible and user cannot unlock this wallet
+
+When the user enter the password the encrypted private key stored in the storage is decrypted. 
+* If it's decrypted successfully then this means that the user entered correct password and extension redirect to account page.
+* If the private key is not decrypt successfully with the entered password, authentication is not possible and user cannot unlock this wallet
 # Import workflow
