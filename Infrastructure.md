@@ -11,4 +11,8 @@ This API is used to detect phishing and scammy websites. When visiting webpage r
 
 
 
-# Authentication
+# Generating waellet worflow
+
+# Authentication workflow
+
+# Import workflow
