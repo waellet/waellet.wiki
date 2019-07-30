@@ -6,7 +6,7 @@ Example call for connection authorization:
 
 **Example**
 
-```
+```javascript
 Aepp.request.connect()
 ```
 
@@ -51,7 +51,7 @@ The page can invoke a transaction signature request from the user like so:
 
 **Example**
 
-```
+```javascript
 Aepp
 .request
 .sign({
@@ -120,7 +120,7 @@ For iteracting with smart contract there are two methods available **contractCal
 
 **Example**
 
-```
+```javascript
 Aepp
 .request
 .contractCallStatic({
@@ -133,7 +133,7 @@ Aepp
 
 **Result (promise):**
 
-If call failed appropriate error message is returned
+If the call failed appropriate error message is returned
 ```
 {
   "error": {
@@ -162,7 +162,7 @@ If call failed appropriate error message is returned
 
 **Example**
 
-```
+```javascript
 Aepp
 .request
 .contractCall({
