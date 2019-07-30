@@ -36,4 +36,4 @@ When the user enter the password the encrypted private key stored in the storage
 * If the private key is not decrypt successfully with the entered password, authentication is not possible and user cannot unlock this wallet
 # Import workflow
 
-_For encrypt and decrypt the private key [argon browser library](https://github.com/antelle/argon2-browser) and Aeternity SDK keystore are used _
+_For encrypt and decrypt the private key [argon browser library](https://github.com/antelle/argon2-browser) and Aeternity SDK keystore are used_
