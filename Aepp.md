@@ -133,11 +133,11 @@ Aepp
 
 **Result (promise):**
 
-It call succeeded:
+If call succeeded result object is return with the information about the transaction. In `decoded` property is the decoded value from `result.returnValue`
 ```
 {
     "decoded": "None",
-    "i"d: "ec21c7f0-2375-4c43-bcd5-5a87259f10f5",
+    "id": "ec21c7f0-2375-4c43-bcd5-5a87259f10f5",
     "method": "aeppMessage"
     "resolve": true
     "result": {
