@@ -132,6 +132,26 @@ Aepp
 ```
 
 **Result (promise):**
+It the call succeeded:
+```
+{
+    "decoded": "None",
+    "i"d: "ec21c7f0-2375-4c43-bcd5-5a87259f10f5",
+    "method": "aeppMessage"
+    "resolve": true
+    "result": {
+        "callerId": "ak_2dY7HSsxH3yGL5j7mNvYYjFGTZwqtLNyoLSSaymn1wLKFSneeQ"
+        "callerNonce": 701
+        "contractId": "ct_Ko4EJYi8iL6U49hpEVdink5oosztBoj3gMfskZAvd28k24wP1"
+        "gasPrice": 1000000000
+        "gasUsed": 2199
+        "height": 117018
+        "log": []
+        "returnType": "ok"
+        "returnValue": "cb_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAE/6D2E="
+    }
+}
+```
 
 If the call failed appropriate error message is returned
 ```json
