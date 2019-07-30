@@ -12,6 +12,10 @@ This API is used to detect phishing and scammy websites. When visiting webpage r
 
 
 # Generating waellet worflow
+When user install extension for first time or delete the data of the extension, there is option to generate new waellet.
+The workflow of generating wallet is:
+1. Enter password with which you can access your wallet after logout, encrypt and decrypt your private key
+2. After entering password 12 word mnemonic phrase is generated using [bip39 library](https://www.npmjs.com/package/@aeternity/bip39)
 
 # Authentication workflow
 
