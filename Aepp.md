@@ -1,11 +1,14 @@
 When a webpage is opened the extension is injecting an `Aepp` object in it. With this object you can comunicate with the extension - send AE, calling contract methods, etc
 In order for a webpage (assuming but not limited to decentralized application) wants to interact with the waellet extension it needs to perform 2 steps.
-1. First the page should ask the user for confirmation and authorization of the connection.
+## Aepp.request.connect
+First the page should ask the user for confirmation and authorization of the connection.
 Example call for connection authorization:
 
-`Aepp.request.connect()`
+**Example**
 
-Result (promise):
+```Aepp.request.connect()```
+
+**Result (promise):**
 
 if connection is canceled:
 
@@ -28,17 +31,30 @@ if connection is canceled:
 if connection is established:
 ```
 {  
-  "id":"452d74d1-a25f-4635-b497-6b5165714108",
-  "jsonrpc":"2.0",
-  "message":"Connection established",
-  "method":"aeppMessage",
-  "resolve":true
+	id:"452d74d1-a25f-4635-b497-6b5165714108",
+	jsonrpc:"2.0",
+	message:"Connection established",
+	method:"aeppMessage",
+	resolve:true
 }
 ```
+## Aepp.request.sign
+The page can invoke a transaction signature request from the user like so:
 
-2. The page can invoke a transaction signature request from the user like so:
+| Param | Type | Default |
+| --- | --- | --- |
+| [options] | `Object` | <code>{}</code> |
+| options.recipientId | `String` |  |
+| options.amount | `Int` |  |
 
-`Aepp.request.sign({recipientId:"ak_2DDLbYBhHcuAzNg5Un853NRbUr8JVjZeMc6mTUpwmiVzA4ic6X", amount: 0.01})`
+**Example**
+
+```
+Aepp.request.sign({
+	recipientId:"ak_2DDLbYBhHcuAzNg5Un853NRbUr8JVjZeMc6mTUpwmiVzA4ic6X",
+	amount: 0.01
+})
+```
 
 **Result (promise):**
 
@@ -90,5 +106,61 @@ For iteracting with smart contract there are two methods available **contractCal
 
 ## Aepp.request.contractCallStatic
 
+| Param | Type | Default |
+| --- | --- | --- |
+| [options] | `Object` | <code>{}</code> |
+| options.source | `String` |  |
+| options.address | `String` |  |
+| options.method | `String` |  |
+| [options.params] | `Array` |  |
+
+**Example**
+
+```
+Aepp.request.contractCallStatic({
+	source:"Contract Source Code",
+	address:"Deployed contract address",
+	method:"Contract method",
+	params:[]
+})
+```
+
+**Result (promise):**
+
+If call failed appropriate error message is returned
+```
+{
+	error: {
+		code: 1
+		data:{
+			request: {}
+		}
+		message: "Invalid contract interface"
+	},
+	id: "f00ac8d0-e122-458b-abf6-637d04b12a19",
+	jsonrpc: "2.0",
+	method: "aeppMessage",
+	resolve: true
+}
+```
 
 ## Aepp.request.contractCall
+
+| Param | Type | Default |
+| --- | --- | --- |
+| [options] | `Object` | <code>{}</code> |
+| options.source | `String` |  |
+| options.address | `String` |  |
+| options.method | `String` |  |
+| [options.params] | `Array` |  |
+
+**Example**
+
+```
+Aepp.request.contractCall({
+	source:"Contract Source Code",
+	address:"Deployed contract address",
+	method:"Contract method",
+	params:[]
+})
+```
