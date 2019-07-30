@@ -62,7 +62,7 @@ Aepp
 
 **Result (promise):**
 
-if the transaction is successful:
+if the transaction is successfull:
 
 ```json
 {
