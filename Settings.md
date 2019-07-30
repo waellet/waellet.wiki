@@ -9,4 +9,9 @@ Because claim transactions can be slow, after sending claim transaction an inter
 ## Language change
 Feature to change the language of the extension. All language strings are saved in language json file with the corresponding keys
 # Advanced settings
+## Export keystore
+This feature allows the user to export the encrypted private key (keystore)
 # Security & Privacy
+## Privacy Data
+From this section all saved hosts by `Aepp.request.connect()` can be removed. This will lead to requesting connection from all Aepps.
+## Reveal Private Key
