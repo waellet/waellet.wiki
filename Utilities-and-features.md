@@ -13,7 +13,7 @@ Main functions in Waellet that are used are:
 * `create_allowance` for creating allowance for `for_account`
 * `transfer_allowance` for transferring tokens from `from_account` for `for_account`
 * `allowance` for getting the allowed spendable amount from `from_account` for `for_account`
-* `allowances` for getting all allowances for the current smart contract
+* `allowances` for getting all allowances for the current smart contract.
 Тo select the fungible token, that user wants to interact with in **Create** and **Transfer** is also required field.
 
 
