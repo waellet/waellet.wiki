@@ -31,7 +31,7 @@ The workflow of generating wallet is as follows:
 
 _Library used for deriving public keys from the created private key: [Aeternity HD wallet library](https://github.com/aeternity/hd-wallet-js)_
 
-# Authentication workflow
+# Authentication flow
 
 If there is an encrypted private key present in the browser storage:
 
@@ -76,7 +76,7 @@ On user password entry, an attempt to decrypt the encrypted keystore object (con
 
 ```
 
-# Import workflow
+# Import flow
 ## Import from private key
 ## Import from keystore.json
 ## Import from seed phrase
