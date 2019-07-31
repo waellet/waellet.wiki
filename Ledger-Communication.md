@@ -8,7 +8,7 @@ The flow goes like this:
 1. Iframe is injected in Waellet
 2. When extension need to request ledger, postmessage to the iframe is send. Also message listener is registered in the extension to wait response from iframe
 3. Iframe handles the request and sends postmessage to extension (parent window)
-4. Promise is resolved with the data  send from the ledger device
+4. Promise is resolved with data  send from the ledger device
 
 Examples of Leger Bridge methods which send messages to iframe
 
