@@ -97,3 +97,12 @@ If user want to restore account from seed phrase it can be done from this sectio
 _For encrypt and decrypt the private key [argon browser library](https://github.com/antelle/argon2-browser) and Aeternity SDK keystore are used_
 
 # Real Time Updating Data
+All data in Waellet is fetch constantly via `setInterval`.
+
+This is the data fetch:
+
+* If active token is not AE, token balance of the active account is fetched
+* AE token balance of the active account
+* If menu dropdown is opened - balance of tokens of the active account
+* If account dropdown is opened - balances of all subaccounts
+* All mined claim transactions which need to send update name transaction
