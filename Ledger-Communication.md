@@ -9,3 +9,18 @@ The flow goes like this:
 2. When extension need to request ledger postmessage to the iframe is send. Also message listener is registered in the extension to wait response from the iframe
 3. The iframe handles the request and sends postmessage to the extension (parent window)
 4. Promise is resolved with the data  send from the ledger device
+
+Examples of Leger Bridge methods which send messages to iframe
+* 
+``` javascript
+_sendMessage (msg, cb) {
+    msg.target = 'LEDGER-IFRAME'
+    this.iframe.contentWindow.postMessage(msg, '*')
+    window.addEventListener('message', ({ origin, data }) => {
+        if (origin !== this._getOrigin()) return false
+        if (data && data.action && data.action === `${msg.action}-reply`) {
+            cb(data)
+        }
+    })
+}
+```
