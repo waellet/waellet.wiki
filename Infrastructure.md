@@ -84,7 +84,7 @@ After ecnrypting, the encrypted private key is stored in the storage and the use
 Keystore.json file is file containing encrypted private key. If user have export of the private key it can be imported from this module. After uploading keystore.json file, user must enter password with which the keystore is ecrypted. After entering the file keystore is decrypted with the password. 
 
 * If it's decrypted successfully, it means that the user entered the correct password, and extension redirects the user to account page.
-* If the keystore is not decrypted successfully with the entered password, authentication is not possible and the user cannot unlock this wallet.
+* If the keystore is not decrypted successfully with the entered password, authentication is not possible and the user cannot unlock this keystore.json file.
 ## Import from seed phrase
 
 _For encrypt and decrypt the private key [argon browser library](https://github.com/antelle/argon2-browser) and Aeternity SDK keystore are used_
