@@ -85,5 +85,7 @@ export const getHdWalletAccount = (wallet, accountIdx = 0) => {
 }
 ```
 ## Adding Ledger account
-When clicking Add Ledger Account button from account menu, if there is no ledger accounts in the wallet, page with Ledger setup is displayed. At the end of the page button for adding Ledger account is present. When click the button method `getAddress` from LedgerBridge class is called. This method request access from Ledger device for given account. To add the requested account, confirmation from Ledger device is required. 
+When clicking Add Ledger Account button from account menu, if there are no ledger accounts in the wallet, page with Ledger setup is displayed. At the end of the page button for adding Ledger account is present. When click the button method `getAddress` from LedgerBridge class is called. This method request access from Ledger device for given account. To add the requested account, confirmation from Ledger device is required. 
+
+If there are ledger accounts added, when clicking Add Ledger Account button, directly confirmation from Ledger device is required
 ## Adding AirGap account
