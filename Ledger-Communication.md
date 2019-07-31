@@ -11,6 +11,7 @@ The flow goes like this:
 4. Promise is resolved with the data  send from the ledger device
 
 Examples of Leger Bridge methods which send messages to iframe
+
 * 
 ``` javascript
 _sendMessage (msg, cb) {
