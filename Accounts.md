@@ -3,6 +3,10 @@ In the account page there is info about the selected account - public key, accou
 
 When visiting Account page polling interval is started which fetch data for transaction on every 2500ms. When selecting different account all information in Account page is change corresponding to the selected account.
 
+All accounts in Waellet are derived from the derivation path (`m/purpose'/coin_type'/account_index'/change'/address_index'`):
+
+`m/44H/457H/${account_index}H/0H/${address_index}H`
+
 # Send
 From Account page Send functionality can be accessed. To send tokens to someone the public key/registered name of the recipient have to be specified. There is option for quick choose subaccount address. After entering recipient, amount have to selected. If recipient is name, not public key method `getNameEntryByName` is called to retrieve the public key of this name.
 ``` javascript
