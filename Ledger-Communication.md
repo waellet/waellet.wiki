@@ -12,7 +12,7 @@ The flow goes like this:
 
 Examples of Leger Bridge methods which send messages to iframe
 
-* 
+* Method for sending message to iframe and wait for response
 ``` javascript
 _sendMessage (msg, cb) {
     msg.target = 'LEDGER-IFRAME'
