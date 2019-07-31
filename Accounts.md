@@ -32,4 +32,7 @@ For more info about Ledger communication [click here](https://github.com/waellet
 # Manage Accounts
 In manage accounts user can derive new public keys from the private key. User also can set names to the accounts. All added accounts are saved in the storage. 
 ## Deriving accounts from same private key
-For deriving accounts [hd wallet](https://github.com/aeternity/hd-wallet-js) library is used
+For deriving accounts [hd wallet](https://github.com/aeternity/hd-wallet-js) library is used.
+Two methods from this library are used
+* `generateHdWallet` with this method by given private key Hd Wallet object is created
+* `getKeyPair` with this method key pair is derived
