@@ -40,7 +40,7 @@ The min fee of the transaction is calculated based on the connected network, sen
 After clicking confirm transaction the user is redirected to page where is generated qr code with the transaction details. With the AirGap Scanner user has to scan this qr code. Next step is to scan the AirGap generated qr code for confirmation with the extension camera. That's how signed tx is returned to the extension. The extension send the signed transaction to the network. If transaction confirmation fails, appropriate error message is shown.
 The url for the qr codes are Crypto encoded. 
 
-_For more info about AirGap functions - utils/airGap.js_
+For more info about AirGap functions - _utils/airGap.js_
 
 For generating the qr code is used [qrcode.vue library](https://www.npmjs.com/package/qrcode.vue)
 For scanning the qr code is used [vue-qrcode-reader library](https://github.com/gruhn/vue-qrcode-reader)
