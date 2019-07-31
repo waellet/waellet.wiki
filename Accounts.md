@@ -35,4 +35,34 @@ In manage accounts user can derive new public keys from the private key. User al
 For deriving accounts [hd wallet](https://github.com/aeternity/hd-wallet-js) library is used.
 Two methods from this library are used
 * `generateHdWallet` with this method by given private key Hd Wallet object is created
+``` javascript
+export const generateHdWallet = (seed) => {
+    
+    if(typeof seed == 'string' ) {
+        seed = Buffer.from(seed,'hex');
+    }
+
+    return generateHDWallet(seed);
+}
+```
 * `getKeyPair` with this method key pair is derived
+``` javascript
+export const getHdWalletAccount = (wallet, accountIdx = 0) => {
+    
+    if(wallet.chainCode.constructor !== Uint8Array) {
+        wallet = JSON.parse(JSON.stringify(wallet));
+        wallet = {
+            chainCode:new Uint8Array(new Uint8Array(Object.values(wallet.chainCode))),
+            privateKey:new Uint8Array(new Uint8Array(Object.values(wallet.privateKey)))
+        }
+    }
+    
+    const keyPair = getKeyPair(derivePathFromKey(`${accountIdx}h/0h/0h`, wallet).privateKey);
+
+    return {
+        ...keyPair,
+        idx:accountIdx,
+        address: Crypto.aeEncodeKey(keyPair.publicKey)
+    };
+}
+```
