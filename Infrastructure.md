@@ -78,6 +78,8 @@ On user password entry, an attempt to decrypt the encrypted keystore object (con
 
 # Import flow
 ## Import from private key
+User can restore his wallet by importing private key. After entering the private key, password is required. This password will be used to encrypt the private key and allow the user to unlock the wallet.
+After ecnrypting, the encrypted private key is stored in the storage and the user is redirected to account page.
 ## Import from keystore.json
 ## Import from seed phrase
 
