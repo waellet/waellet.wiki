@@ -24,10 +24,21 @@ When click the Send button, the extension redirects to sign transaction page. Fr
 
 The min fee of the transaction is calculated based on the connected network, send amount, transaction type, sender, recipient, etc..
 
-After clicking confirm confirm transaction request send to ledger. When transaction is confirmed from the Ledger, signed tx is returned to the extension. The extension send the signed transaction to the network. If transaction confirmation fails, appropriate error message is shown.
+After clicking confirm transaction request send to ledger. When transaction is confirmed from the Ledger, signed tx is returned to the extension. The extension send the signed transaction to the network. If transaction confirmation fails, appropriate error message is shown.
 
 For more info about Ledger communication [click here](https://github.com/waellet/waellet/wiki/Ledger-Communication)
+
 ## AirGap Account
+With predefined access for using the browser camera users can scan qr code to sign transaction with their AirGap Account in another offline device.
+**Exception: Camera is currently unavailable in Mozilla Firefox browser.**
+
+When click the Send button, the extension redirects to sign transaction page. From this page user can confirm or reject the prepared transaction. Also there is option to select custom fee amount. The max fee amount is the max reasonable fee amount. 
+
+The min fee of the transaction is calculated based on the connected network, send amount, transaction type, sender, recipient, etc..
+
+After clicking confirm transaction you are redirected to page where is generated qr code with the transaction details. With your AirGap Scanner you have to scan this qr code. Next step is to scan in the extension the AirGap generated qr code for confirmation. That's how signed tx is returned to the extension. The extension send the signed transaction to the network. If transaction confirmation fails, appropriate error message is shown.
+For generating the qr code is used [qrcode.vue library](https://www.npmjs.com/package/qrcode.vue)
+For scanning the qr code is used [vue-qrcode-reader library](https://github.com/gruhn/vue-qrcode-reader)
 
 # Manage Accounts
 In manage accounts user can derive new public keys from the private key. User also can set names to the accounts. All added accounts are saved in the storage. 
