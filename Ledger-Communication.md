@@ -45,3 +45,25 @@ getAddress(accountIdx) {
     })
 }
 ```
+* Method for signing tx from ledger device
+``` javascript
+signTransaction(accountIdx,tx,networkId) {
+    return new Promise((resolve, reject) => {
+        this._sendMessage({
+            action: 'ledger-sign-transaction',
+            params: {
+                accountIdx,
+                tx,
+                networkId
+            },
+        },
+        ({success, payload}) => {
+            if (success) {
+                resolve(payload)
+            } else {
+                reject(payload.error || 'Unknown error')
+            }
+        })
+    })
+}
+```
