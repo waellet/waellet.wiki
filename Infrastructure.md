@@ -95,3 +95,5 @@ If user want to restore account from seed phrase it can be done from this sectio
 6. Redirect to account page 
 
 _For encrypt and decrypt the private key [argon browser library](https://github.com/antelle/argon2-browser) and Aeternity SDK keystore are used_
+
+# Real Time Updating Data
