@@ -45,6 +45,7 @@ For more info about AirGap functions - _utils/airGap.js_
 For generating the qr code is used [qrcode.vue library](https://www.npmjs.com/package/qrcode.vue)
 For scanning the qr code is used [vue-qrcode-reader library](https://github.com/gruhn/vue-qrcode-reader)
 ## Send when selected token is not AE
+When the selected token is some fungible token, the send flow is a bit different. Transaction which is made for send fungible token is not send tx, but contract call tx. Method `transfer` from fungible token contract is call
 # Manage Accounts
 In manage accounts user can derive new public keys from the private key. User also can set names to the accounts. All added accounts are saved in the storage. 
 ## Deriving accounts from same private key
