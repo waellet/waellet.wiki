@@ -48,7 +48,7 @@ For scanning the qr code is used [vue-qrcode-reader library](https://github.com/
 When the selected token is some fungible token, the send flow is a bit different. Transaction which is made for send fungible token is not send tx, but contract call tx. Method `transfer` from fungible token contract is called
 # Manage Accounts
 In manage accounts user can derive new public keys from the private key. User also can set names to the accounts. All added accounts are saved in the storage. 
-## Deriving accounts from same private key
+## Deriving accounts from same private key for HdWallet accounts
 For deriving accounts [hd wallet](https://github.com/aeternity/hd-wallet-js) library is used.
 
 Three methods from this library are used
@@ -84,3 +84,5 @@ export const getHdWalletAccount = (wallet, accountIdx = 0) => {
     };
 }
 ```
+## Adding Ledger account
+## Adding AirGap account
