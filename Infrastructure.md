@@ -106,3 +106,36 @@ This is the data fetch:
 * If menu dropdown is opened - balance of tokens of the active account
 * If account dropdown is opened - balances of all subaccounts
 * All mined claim transactions which need to send update name transaction
+``` javascript
+pollData() {
+  let triggerOnce = false
+  let running = false
+  this.polling = setInterval(async () => {
+    if(this.sdk != null && this.isLoggedIn) {
+        if(this.current.token != 0) {
+          this.$store.dispatch('updateBalanceToken')
+        }
+        this.$store.dispatch('updateBalance');
+        if(this.dropdown.account) {
+          this.$store.dispatch('updateBalanceSubaccounts');
+        }
+        if(this.dropdown.settings) {
+          this.$store.dispatch('updateBalanceTokens');
+        }
+        if(!this.$router.currentRoute.path.includes("/sign-transaction")) {
+          if(!running) {
+            running = true
+            this.$store.dispatch('updateRegisteredName').then(res => {
+              running = false
+            })
+          }
+        }
+        if(!triggerOnce) {
+          this.$store.dispatch('getRegisteredNames')
+          this.$store.dispatch('updateBalanceSubaccounts');
+          triggerOnce = true
+        }
+    }
+  }, 2500);
+}
+```
