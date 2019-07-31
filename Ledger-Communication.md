@@ -25,3 +25,23 @@ _sendMessage (msg, cb) {
     })
 }
 ```
+* Method for getting address from the ledger device
+``` javascript
+getAddress(accountIdx) {
+    return new Promise((resolve, reject) => {
+        this._sendMessage({
+            action: 'ledger-get-address',
+            params: {
+                accountIdx
+            },
+        },
+        ({success, payload}) => {
+            if (success) {
+                resolve(payload)
+            } else {
+                reject(payload.error || 'Unknown error')
+            }
+        })
+    })
+}
+```
