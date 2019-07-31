@@ -44,7 +44,7 @@ For more info about AirGap functions - _utils/airGap.js_
 
 For generating the qr code is used [qrcode.vue library](https://www.npmjs.com/package/qrcode.vue)
 For scanning the qr code is used [vue-qrcode-reader library](https://github.com/gruhn/vue-qrcode-reader)
-
+## Send when selected token is not AE
 # Manage Accounts
 In manage accounts user can derive new public keys from the private key. User also can set names to the accounts. All added accounts are saved in the storage. 
 ## Deriving accounts from same private key
