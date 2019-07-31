@@ -31,6 +31,8 @@ For more info about Ledger communication [click here](https://github.com/waellet
 ## AirGap Account
 With predefined access for using the browser camera users can scan qr code to sign transaction with their AirGap Account in another offline device.
 **Exception: Camera is currently unavailable in Mozilla Firefox browser.**
+***
+
 
 When click the Send button, the extension redirects to sign transaction page. From this page user can confirm or reject the prepared transaction. Also there is option to select custom fee amount. The max fee amount is the max reasonable fee amount. 
 
