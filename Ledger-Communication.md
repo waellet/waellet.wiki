@@ -6,7 +6,7 @@ The iframe is allowed to interact with the Ledger device (since U2F requires SSL
 
 The flow goes like this:
 1. Iframe is injected in Waellet
-2. When extension need to request ledger postmessage to the iframe is send. Also message listener is registered in the extension to wait response from the iframe
+2. When extension need to request ledger, postmessage to the iframe is send. Also message listener is registered in the extension to wait response from iframe
 3. The iframe handles the request and sends postmessage to the extension (parent window)
 4. Promise is resolved with the data  send from the ledger device
 
