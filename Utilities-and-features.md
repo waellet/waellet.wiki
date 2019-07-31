@@ -1,12 +1,9 @@
 # Allowances
-The allowances functions are based on [AEX-9 Standard](https://github.com/mradkov/AEXs/blob/master/AEXS/aex-9.md)
-This standard will allow decentralized applications and wallets to handle tokens across multiple interfaces.
-
-The most important here are transfer, balance and the Transfer event.
-
 A standard interface allows any tokens to be re-used by other applications: from wallets to decentralized exchanges.
 * The following specification is following the ERC20 standard introduced in Ethereum for fungible tokens.
 * This standard is proven to be working and we think we can leverage of using it. It will also help us with interoperability and easier developers on-boarding as the main differences will be Sophia syntax related.
+
+The following standard allows for the implementation of a standard API for tokens within smart contracts. This standard provides basic functionality to transfer tokens, as well as allow tokens to be approved so they can be spent by another on-chain third party.
 
 **There are several implementations available at the moment, which are still in develop progress but the preferred one and used is [this one](https://github.com/mradkov/aeternity-fungible-token/blob/master/contracts/fungible-token.aes).**
 
