@@ -14,3 +14,5 @@ In transactions history page there are several things that happens in the backgr
 * Action watching for changes in selected token
 
 All this actions leads to updating the list of transactions
+
+There is different filters that can be applied in transactions history page
