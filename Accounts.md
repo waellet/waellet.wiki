@@ -50,7 +50,20 @@ export const getHdWalletAccount = (wallet, accountIdx = 0) => {
 When clicking Add Ledger Account button from account menu, if there are no ledger accounts in the wallet, page with Ledger setup is displayed. At the end of the page button for adding Ledger account is present. When click the button method `getAddress` from LedgerBridge class is called. This method request access from Ledger device for given account. To add the requested account, confirmation from Ledger device is required. 
 
 If there are ledger accounts added, when clicking Add Ledger Account button, directly confirmation from Ledger device is required
+
 ## Adding AirGap account
+On click on Create a vault for AirGap the user should follow the steps to setup AirGap, so he can sign transaction from his offline device.
+For the installation of AirGap Vault App is generated Qr Code with [qrcode.vue](https://www.npmjs.com/package/qrcode.vue) library.
+Next step is to scan the generated qr code from AirGap App.
+Because extensions have limited access to browser features, there's no easy way to interact with the browser camera. Waellet use browser to give access to the user to use the camera.
+Once camera is allowed, it's unnecessary user to do it again except if the extension is removed from the browser.
+
+**Attention: Camera is currently unavailable in Mozilla Firefox browser!**
+
+For Qr Reader is used [QrCodeReader](https://github.com/gruhn/vue-qrcode-reader) library.
+The library provides `onInit` function and `onDecode` function.
+
+The scanned content contains the hashed public key of AirGap Account.
 
 # Send
 From Account page Send functionality can be accessed. To send tokens to someone the public key/registered name of the recipient have to be specified. There is option for quick choose subaccount address. After entering recipient, amount have to selected. If recipient is name, not public key method `getNameEntryByName` is called to retrieve the public key of this name.
