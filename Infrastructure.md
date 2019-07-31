@@ -86,5 +86,12 @@ Keystore.json file is file containing encrypted private key. If user have export
 * If it's decrypted successfully, it means that the user entered the correct password, and extension redirects the user to account page.
 * If the keystore is not decrypted successfully with the entered password, authentication is not possible and the user cannot unlock this keystore.json file.
 ## Import from seed phrase
+If user want to restore account from seed phrase it can be done from this section.
+1. User enter seed phrase
+2. Prompt for entering password
+3. From the entered seed phrase, private key is generated
+4. Private key is encrypted with the entered password
+5. Encrypted private key is stored in the storage
+6. Redirect to account page 
 
 _For encrypt and decrypt the private key [argon browser library](https://github.com/antelle/argon2-browser) and Aeternity SDK keystore are used_
