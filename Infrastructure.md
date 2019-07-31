@@ -5,7 +5,7 @@
 Waellet is using the [aeternity javascript SDK](https://github.com/aeternity/aepp-sdk-js) for blockchain operations related to transaction building, broadcasting, and smart contract calls. 
 
 ## Aeternity Middleware
-
+Wallet is using Aeternity Middleware for fetching account transactions and account registered names
 ## Malicious websites tracker
 
 The [EtherscamDB API](https://etherscamdb.info/api/) is used to detect phishing and scammy websites. When visiting webpage request to API is made with the host of the visited page. If the API returns a response that this host is marked as scammy, the extension redirect to a page which explains the possible security risks of visiting this page and allowing the user to continue at own risk.
