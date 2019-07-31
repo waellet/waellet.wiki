@@ -3,7 +3,7 @@ In the account page there is info about the selected account - public key, accou
 
 When visiting Account page polling interval is started which fetch data for transaction on every 2500ms. When selecting different account all information in Account page is change corresponding to the selected account.
 
-All accounts in Waellet are derived from the derivation path (`m/purpose'/coin_type'/account_index'/change'/address_index'`):
+All accounts in Waellet are derived from the derivation path:
 
 `m/44H/457H/${account_index}H/0H/${address_index}H`
 
