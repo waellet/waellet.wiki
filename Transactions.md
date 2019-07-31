@@ -6,3 +6,10 @@ There several types of transaction supported in Waellet
 * Name Claim Tx
 * Name Preclaim Tx
 * Name Update Tx
+
+In transactions history page there are several things that happen in the background
+* Polling interval which checking for new transactions
+* Action watching for changes in the selected public address
+* Action watching for changes in network
+* Action watching for changes in selected token
+All this actions leads to updating the list of transactions
