@@ -12,4 +12,5 @@ In transactions history page there are several things that happen in the backgro
 * Action watching for changes in the selected public address
 * Action watching for changes in network
 * Action watching for changes in selected token
+
 All this actions leads to updating the list of transactions
