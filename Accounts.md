@@ -30,4 +30,6 @@ For more info about Ledger communication [click here](https://github.com/waellet
 ## AirGap Account
 
 # Manage Accounts
+In manage accounts user can derive new public keys from the private key. User also can set names to the accounts. All added accounts are saved in the storage. 
 ## Deriving accounts from same private key
+For deriving accounts [hd wallet](https://github.com/aeternity/hd-wallet-js) library is used
