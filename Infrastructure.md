@@ -29,6 +29,36 @@ The workflow of generating wallet is as follows:
 7. The encrypted private key is stored in the storage of the extension.
 8. A flag in the storage is raised, indicating that the user is logged in.
 
+```
+  +----------+
+  | password |
+  | prompt   |
+  +----+-----+
+       |
+       |
+       v               +---------------------+
+  +----+-----+         |  storage            |
+  | generate |         |                     |
+  | seed     |         |    +-----------+    |
+  +----+-----+      +-------+ encrypted |    |
+       |            |  |    | keypair   |    |
++----->+            |  |    +-----+-----+    |
+|      v            |  |          |          |
+| +----+-----+      |  |          |          |
+| | confirm  |      |  |          v          |
+| | seed     +--Y---+  |    +-----+-----+    |
+| +----+-----+         |    |   logged  |    |
+|      |            +-------+   in      |    |
+|      N            |  |    |   flag    |    |
+|      |            |  |    +-----------+    |
++------+            v  +---------------------+
+               +----+----+
+               | account |
+               | page    |
+               +---------+
+
+```
+
 _Library used for deriving public keys from the created private key: [Aeternity HD wallet library](https://github.com/aeternity/hd-wallet-js)_
 
 # Authentication flow
@@ -47,7 +77,6 @@ On user password entry, an attempt to decrypt the encrypted keystore object (con
 
 ```
         +---------------------+
-        |                     |
         |  storage            |
         |                     |
         |    +-----------+    |
@@ -56,22 +85,17 @@ On user password entry, an attempt to decrypt the encrypted keystore object (con
         |    +-----------+    |
         |          |          |
         |          |          |
-        |          |          |
-        |          |          |
         |          v          |
-        |    +-----------+    |
-        |    |   logged  |    |
-     +------ Y   in      N ------+
-     |  |    |   flag    |    |  |
+        |    +-----+-----+    |
+        |    | logged in |    |
+     +-----Y-+ flag      +-N-----+
      |  |    +-----------+    |  |
-     |  |                     |  |
-     |  +---------------------+  + <-----+
-     |                           |       |
-     v                           |       |
-+---------+   correct      +-----v----+  |
-| account |   password     | password |  |
-| page    | <------------- Y prompt   N -+
-|         |                |          |
+     |  +---------------------+  + <------+
+     |                           |        |
+     v                           |        |
++---------+   correct      +-----v----+   |
+| account |   password     | password |   |
+| page    | <------------Y-+ prompt   +-N-+
 +---------+                +----------+
 
 ```
