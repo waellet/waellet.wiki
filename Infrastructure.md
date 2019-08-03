@@ -39,14 +39,14 @@ The workflow of generating wallet is as follows:
        v               +---------------------+
   +----+-----+         |  storage            |
   | generate |         |                     |
-  | seed     |         |    +-----------+    |
+  | mnemonic |         |    +-----------+    |
   +----+-----+      +-------+ encrypted |    |
        |            |  |    | keypair   |    |
 +----->+            |  |    +-----+-----+    |
 |      v            |  |          |          |
 | +----+-----+      |  |          |          |
 | | confirm  |      |  |          v          |
-| | seed     +--Y---+  |    +-----+-----+    |
+| | mnemonic +--Y---+  |    +-----+-----+    |
 | +----+-----+         |    | logged in |    |
 |      |            +-------+ flag      |    |
 |      N            |  |    +-----------+    |
