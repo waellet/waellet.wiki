@@ -197,8 +197,28 @@ Aepp
 ```
 **Result (promise):**
 
-In this method, the responses are the same as `contractCallStatic` method
+The responses in this method are the same as in `contractCallStatic` method.
 
+## Aepp.get.address
+
+To get the current active address one could request it like this:
+
+```javascript
+Aepp
+.get
+.address()
+```
+
+**Result (promise):**
+```javascript
+{ 
+   "address": "ak_2dY7HSsxH3yGL5j7mNvYYjFGTZwqtLNyoLSSaymn1wLKFSneeQ",
+   "id": null,
+   "jsonrpc": "2.0",
+   "method": "aeppMessage",
+   "resolve": true
+}
+```
 # Aepp communication workflow
 
 The communication between an Aepp and the Waellet goes as follows:
