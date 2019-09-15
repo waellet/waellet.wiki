@@ -9,7 +9,7 @@ Example call for connection authorization:
 **Example**
 
 ```javascript
-Aepp.request.connect()
+Aepp.request.connect().then(result => console.log(result))
 ```
 
 **Result (promise):**
@@ -59,7 +59,7 @@ Aepp
 .sign({
   recipientId: "ak_2DDLbYBhHcuAzNg5Un853NRbUr8JVjZeMc6mTUpwmiVzA4ic6X",
   amount: 0.01
-})
+}).then(result => console.log(result))
 ```
 
 **Result (promise):**
@@ -130,7 +130,7 @@ Aepp
   address: "Deployed contract address",
   method: "Contract method",
   params: []
-})
+}).then(result => console.log(result))
 ```
 
 **Result (promise):**
@@ -195,7 +195,7 @@ Aepp
   method: "Contract method",
   params: [],
   options: { amount: 0.01 }
-})
+}).then(result => console.log(result))
 ```
 **Result (promise):**
 
@@ -209,6 +209,7 @@ To get the current active address one could request it like this:
 Aepp
 .get
 .address()
+.then(result => console.log(result))
 ```
 
 **Result (promise):**
