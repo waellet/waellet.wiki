@@ -182,6 +182,7 @@ If the call failed appropriate error message is returned
 | options.address | `String` |  |
 | options.method | `String` |  |
 | [options.params] | `Array` |  |
+| [options.options] | `Object` | <code>{fee, ttl, gas, amount, deposit }</code> |
 
 **Example**
 
@@ -192,7 +193,8 @@ Aepp
   source: "Contract Source Code",
   address: "Deployed contract address",
   method: "Contract method",
-  params: []
+  params: [],
+  options: { amount: 0.01 }
 })
 ```
 **Result (promise):**
