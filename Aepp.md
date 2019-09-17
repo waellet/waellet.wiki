@@ -9,7 +9,10 @@ Example call for connection authorization:
 **Example**
 
 ```javascript
-Aepp.request.connect().then(result => console.log(result))
+Aepp
+.request
+.connect()
+.then(result => console.log(result))
 ```
 
 **Result (promise):**
@@ -59,7 +62,8 @@ Aepp
 .sign({
   recipientId: "ak_2DDLbYBhHcuAzNg5Un853NRbUr8JVjZeMc6mTUpwmiVzA4ic6X",
   amount: 0.01
-}).then(result => console.log(result))
+})
+.then(result => console.log(result))
 ```
 
 **Result (promise):**
@@ -130,7 +134,8 @@ Aepp
   address: "Deployed contract address",
   method: "Contract method",
   params: []
-}).then(result => console.log(result))
+})
+.then(result => console.log(result))
 ```
 
 **Result (promise):**
@@ -195,7 +200,8 @@ Aepp
   method: "Contract method",
   params: [],
   options: { amount: 0.01 }
-}).then(result => console.log(result))
+})
+.then(result => console.log(result))
 ```
 **Result (promise):**
 
