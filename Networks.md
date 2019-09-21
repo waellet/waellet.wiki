@@ -11,10 +11,10 @@ Every network in the extension is described with the following properties:
 ```javascript
 "Mainnet": 
 {
-  "url": "https://sdk-mainnet.aepps.com",
-  "internalUrl": "https://sdk-mainnet.aepps.com",
-  "networkId": "ae_mainnet",
-  "middlewareUrl": "http://mdw.aepps.com/",
-  "explorerUrl":"https://testnet.explorer.aepps.com"
+  "url"           : "https://sdk-mainnet.aepps.com",
+  "internalUrl"   : "https://sdk-mainnet.aepps.com",
+  "networkId"     : "ae_mainnet",
+  "middlewareUrl" : "http://mdw.aepps.com/",
+  "explorerUrl"   : "https://explorer.aepps.com"
 }
 ```
