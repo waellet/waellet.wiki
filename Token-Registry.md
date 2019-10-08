@@ -8,7 +8,7 @@ The waellet will be auto fetching the user balances without the need of manually
 
 # Contract interface and implementation
 
-```
+```javascript
 contract Token =
   record meta_info =
     { name : string
