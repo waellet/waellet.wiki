@@ -43,6 +43,6 @@ Source code: [waellet/token-registry](https://github.com/waellet/waellet-contrac
 
 # Contract addresses
 
-Mainnnet address: None
+Mainnnet address: `ct_UAzV9RcXEMsFcUCmrPN4iphbZroM7EHk3wvdidDYgZGGBo3hV`
 
 Testnet address: `ct_Ask9wUJ7CATmiR61v2ESJhBZ7pVJqVwo8C1UbW79a1yBu1cv8`
