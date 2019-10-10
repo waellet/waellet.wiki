@@ -6,6 +6,21 @@ The TokenRegistry contract will be used for displaying all the tokens available 
 
 The waellet will be auto fetching the user balances without the need of manually entering the address for each contract.
 
+# Contract addresses
+
+| Network | Contract address |
+| :--- | :--- |
+| Mainnet | ct_UAzV9RcXEMsFcUCmrPN4iphbZroM7EHk3wvdidDYgZGGBo3hV |
+| Testnet | ct_UAzV9RcXEMsFcUCmrPN4iphbZroM7EHk3wvdidDYgZGGBo3hV |
+
+Note: The contract used in waellet is located at these addresses. We suggest other interfaces, decentralized applications, decentralized exchanges, and wallets use the same addresses in order to have an on-chain synced library of tokens without sacrificing user experience. 
+
+# Adding token
+
+If anyone wants to add a new token to the Token Registry contract, they should call `add_token(token: Token)` method, providing the AEX-9 (aeternity fungible token) token contract address (ex. `ct_...`).
+
+Note: The caller will pay for the tx fees for storing the new address in the smart contract's state.
+
 # Contract interface and implementation
 
 ```javascript
@@ -40,10 +55,3 @@ contract TokenRegistry =
 ```
 
 Source code: [waellet/token-registry](https://github.com/waellet/waellet-contracts/blob/master/contracts/token-registry.aes)
-
-# Contract addresses
-
-| Network | Contract address |
-| :--- | :--- |
-| Mainnet | ct_UAzV9RcXEMsFcUCmrPN4iphbZroM7EHk3wvdidDYgZGGBo3hV |
-| Testnet | ct_UAzV9RcXEMsFcUCmrPN4iphbZroM7EHk3wvdidDYgZGGBo3hV |
