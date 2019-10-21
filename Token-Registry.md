@@ -15,7 +15,7 @@ Note: Token registry contracts will be slightly modified and re-deployed after L
 | Mainnet | ct_UAzV9RcXEMsFcUCmrPN4iphbZroM7EHk3wvdidDYgZGGBo3hV |
 | Testnet | ct_UAzV9RcXEMsFcUCmrPN4iphbZroM7EHk3wvdidDYgZGGBo3hV |
 
-Note: The contract used in waellet is located at these addresses. We suggest other interfaces, decentralized applications, decentralized exchanges, and wallets use the same addresses in order to have an on-chain synced library of tokens without sacrificing user experience. 
+The contract used in waellet is located at these addresses. We suggest other interfaces, decentralized applications, decentralized exchanges, and wallets use the same addresses in order to have an on-chain synced library of tokens without sacrificing user experience. 
 
 # Adding token
 
