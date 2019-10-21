@@ -8,6 +8,8 @@ The waellet will be auto fetching the user balances without the need to manually
 
 # Contract addresses
 
+Note: Token registry contracts will be slightly modified and re-deployed after Lima protocol upgrade, for more efficiency. The state will be migrated and the new contract addresses will published here.
+
 | Network | Contract address |
 | :--- | :--- |
 | Mainnet | ct_UAzV9RcXEMsFcUCmrPN4iphbZroM7EHk3wvdidDYgZGGBo3hV |
