@@ -34,3 +34,26 @@ Meanwhile the tipping functionality works out of the box and one can tip a websi
 The smart contract will act as a jar and store the tips until the rightful owner claims the possesion of the domain.
 
 Tipping smart contract: https://github.com/waellet/waellet-contracts/blob/master/contracts/waellet-tip.aes
+
+### Scheme
+
+```
+          +------------------------------------------------------+
+          |                                                      |
+          |   tip a website                                      |
+          |                                                      |
+          |   +----------------+     verify     +------------+   |
+          |   |                |                |            |   |
+          |   |  tip contract  +--------------->+   oracle   |   |
+          |   |                |                |            |   |
+          |   |     websites   |                |            |   |
+          |   |       tips     |                |            |   |
+          |   |       owners   |    response    |            |   |
+          |   |                +<---------------+            |   |
+          |   |                |                |            |   |
+          |   |                |                |            |   |
+          |   +----------------+                +------------+   |
+          |                                                      |
+          |                                                      |
+          +------------------------------------------------------+
+```
