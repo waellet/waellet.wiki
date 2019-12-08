@@ -71,6 +71,42 @@ Note: The roadmap is still work-in-progress and could be not up-to-date with the
 - [ ] Modules
 </details>
 
+
+
+<details closed>
+<summary>AENS</summary>
+<br>
+
+- [x] Preclaim name
+- [x] Claim name
+- [x] List active auctions
+- [x] Bid for name
+- [ ] Transfer name
+- [ ] Set pointer
+- [ ] Extend name
+- [ ] Watch/notify auction
+- [ ] Keep track of your AENS names (expiring dates etc.) - after introducing this change for the AENS names it will become harder for one to track which of their AENS names expire when, so waellet is planned to provide a nice interface for keeping track of this.
+- [ ] Sub AENS names support - AENS will also give the ability to use sub-names in the future (similar to sub-domains), so we will develop an interface for using them (such as assigning them to address/contract/oracle, etc.)
+</details>
+
+<details closed>
+<summary>Fungible tokens</summary>
+<br>
+
+Deployment of a mint/burn-able tokens (or any other from the extensions - see aex9) - Deploy different AEX-9 standard supported fungible-token (e.g. token with fixed `total_supply`, mint/burn-able token, token with allowances, and more token extensions.)
+
+- [x] deploy aex9 token (currently only full with mint and burn)
+- [x] FT contract registry
+  - [x] AEVM support
+  - [x] FATE support
+- [x] interface for mint
+- [x] interface for burn
+- [x] add a token from address
+- [x] add a token to the FT registry contract
+- [ ] interface for customizing extensions
+- [ ] extract FT logic to library for reuse
+</details>
+
 <details closed>
 <summary>Tipping</summary>
 <br>
@@ -86,12 +122,26 @@ Note: The roadmap is still work-in-progress and could be not up-to-date with the
 </details>
 
 <details closed>
+<summary>State channels</summary>
+<br>
+
+- [x] Open a channel directly trough the browser extension
+- [ ] State channel parameters and customization
+- [ ] List open channels
+- [ ] Rejoin a channel - when opening a channel a `secret` and `channel_id` is given to the user, there should be some mechanism allowing easy rejoining without compromising the security
+- [ ] Select custom node for opening SC
+            
+**Note: Currently the node which is currently waellet connected to is used for SC operations. the future performance is dependant on the light-client implementation
+         
+</details>
+
+<details closed>
 <summary>Oracles</summary>
 <br>
 
 Oracles as first-objects in the protocol layer are one of the unique features that aeternity offers its users. We want to lower the gap of using them via waellet.
 
-- [ ] Register an oracle - Waellet will provide an easy way for registering an oracle.
+- [ ] Register an oracle
 - [ ] Operate an oracle - After registering an oracle one should also operate it - provide data for the requested queries. Depending on the registered oracle, waellet will give its users/oracle operators the ability to answer queries.
 - [ ] Query an oracle - It should be pretty easy for one to query an oracle.
 - [ ] Curated list of available oracles (handy while development) - This will allow for users to see a list with the available registered oracles as well as the details needed for their usage, such as fee, query format, answer format, etc.
@@ -99,17 +149,20 @@ Oracles as first-objects in the protocol layer are one of the unique features th
 </details>
 
 <details closed>
-<summary></summary>
+<summary>Governance Voting integration</summary>
 <br>
 
-
+- [ ] Voting proposals - develop an interface and integrate the governance vote proposals. Allow users to create polls/votes with all the additional details needed.
+- [ ] Voting delegations - The emergence of these governance votings will require more time to be spent casting votes and making decisions by the users, so this will allow for the user to delegate their vote to somebody else to do this on their behalf.
 </details>
 
 <details closed>
-<summary></summary>
+<summary>Generalized accounts (GA)</summary>
 <br>
 
-
+- [ ] Functionality/ability to switch to generalized account - we will provide a set of pre-defined generalized accounts templates for usage where no custom and more complex logic is required. We will handle the most wide-spread cases such as Auth and more. 
+- [ ] Deploy custom GA functionality - provide the flexibility to deploy a custom GA functionality while switching your account to GA.
+- [ ] Pre-defined library with simple GAs to reuse
 </details>
 
 ## Further down the road
