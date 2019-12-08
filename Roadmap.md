@@ -1,5 +1,6 @@
 Note: This roadmap is still work-in-progress and could be not up-to-date with the recent developments.
 
+## What's been done so far
 
 <details close>
 <summary>Research phase</summary>
@@ -63,15 +64,42 @@ Note: This roadmap is still work-in-progress and could be not up-to-date with th
 - [ ] tipping button
 </details>
 
+<details closed>
+<summary>Oracles</summary>
+<br>
 
+Oracles as first-objects in the protocol layer are one of the unique features that aeternity offers its users. We want to lower the gap of using them via waellet.
+
+- [ ] Register an oracle - Waellet will provide an easy way for registering an oracle.
+- [ ] Operate an oracle - After registering an oracle one should also operate it - provide data for the requested queries. Depending on the registered oracle, waellet will give its users/oracle operators the ability to answer queries.
+- [ ] Query an oracle - It should be pretty easy for one to query an oracle.
+- [ ] Curated list of available oracles (handy while development) - This will allow for users to see a list with the available registered oracles as well as the details needed for their usage, such as fee, query format, answer format, etc.
+- [ ] Contract-based oracle rating registry - We want to develop a smart contract-based rating board where every user of an oracle can provide feedback.
+</details>
+
+<details closed>
+<summary></summary>
+<br>
+
+
+</details>
+
+<details closed>
+<summary></summary>
+<br>
+
+
+</details>
 
 ## Further down the road
 
+<details closed>
+<summary>More future improvements</summary>
+<br>
 
 - [ ] social recovery
 - [ ] key allowances
-- [ ] state channels
-- [ ] oracles
 - [ ] multi factor auth
 - [ ] batch transactions
 - [ ] integration with WeiDex - depends if they are ready till then.*
+</details>
