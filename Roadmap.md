@@ -57,6 +57,21 @@ Note: The roadmap is still work-in-progress and could be not up-to-date with the
 ## Planned and working on
 
 <details closed>
+<summary>Aepps integration</summary>
+<br>
+
+- [x] `Aepp{}` object injection
+- [x] AEX-2 Compatibility (compatible with sdk-js v7.0.0)
+  - [ ] new interface for `aepp` and `wallet` requests via postMessage [work in progress]
+- [ ] Support more operations
+- [ ] Oracle/State channels/GA interactions
+- [ ] Events log request
+- [ ] Events queries and filtering.
+- [ ] Utilities
+- [ ] Modules
+</details>
+
+<details closed>
 <summary>Tipping</summary>
 <br>
 
