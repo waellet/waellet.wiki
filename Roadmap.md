@@ -1,50 +1,74 @@
-Note: This roadmap is still work-in-progress.
+Note: This roadmap is still work-in-progress and could be not up-to-date with the recent developments.
 
-## Sprint #1 [research phase]
+
+<details close>
+<summary>Research phase</summary>
+<br>
 
 - [x] research metamask
 - [x] research other open-source browser wallets/extensions
 - [x] plan and reason the work further
+</details>
 
-## Sprint #2 [alpha]
+<details close>
+<summary>Alpha release</summary>
+<br>
 
 - [x] create a simple extension
-- [x] connect to aeternity blockchain via the sdk in the extension
+- [x] connect to aeternity blockchain via the SDK in the extension
 - [x] generate wallet functionality
-- [x] basic ui showing the address balance
+- [x] basic user interface showing the address balance
 - [x] sign a transaction (spendtx)
 - [x] receive UI (QR code)
+</details>
 
-## Sprint #3 [beta release]
+<details close>
+<summary>First beta release</summary>
+<br>
 
 - [x] generate multiple addresses
 - [x] feature to import private key/seed phrase
 - [x] switch between different networks (eg. testnet, mainnet)
 - [x] switch between accounts
+</details>
 
-## Sprint #4 [release v1 and start working on v2]
+<details close>
+<summary>Release v1</summary>
+<br>
 
 - [x] bugfixing and improvements after testing
 - [x] transaction history
 - [x] tx history filtering
-- [x] ui/ux improvements
+- [x] UI/UX improvements
+</details>
 
-## Sprint #5 [Further improvements]
+<details close>
+<summary>Further improvements</summary>
+<br>
 
 - [x] fungible token balances
-- [x] aens naming system integration
+- [x] AENS naming system integration
 - [x] contracts and accounts
+</details>
 
-## Sprint #6
+## Planned and working on
 
-- [ ] functionality to tip a website [work in progress]
-- [ ] functionality to claim ownership over a website [work in progress]
+<details closed>
+<summary>Tipping</summary>
+<br>
+
+- [x] functionality to tip a website
+- [x] functionality to claim ownership over a website
 - [ ] tip a twitter tweet [work in progress]
 - [ ] tipping button
+</details>
+
+
+
+## Further down the road
+
+
 - [ ] social recovery
-
-## More
-
 - [ ] key allowances
 - [ ] state channels
 - [ ] oracles
