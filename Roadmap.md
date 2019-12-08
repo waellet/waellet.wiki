@@ -1,6 +1,8 @@
-This is the roadmap of features we plan to include in the waellet extension.
+This is our vision for the waellet development further combined with our efforts contributing to the whole aeternity ecosystem.
 
-Note: The roadmap is still work-in-progress and could be not up-to-date with the recent developments.
+This document aims to outline what development, improvements, and additional features we want to implement in the waellet and the vision we have for it in the future.
+
+Note: The roadmap is still work-in-progress and could be not up-to-date with the recent developments. Please also keep in mind that for every new feature we implement tests and documentation should also be developed and maintained, so the maintenance of this steadily becomes incremental after every new feature - be patient.
 
 ## What's been done so far
 
