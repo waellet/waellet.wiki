@@ -1,4 +1,6 @@
-Note: This roadmap is still work-in-progress and could be not up-to-date with the recent developments.
+This is the roadmap of features we plan to include in the waellet extension.
+
+Note: The roadmap is still work-in-progress and could be not up-to-date with the recent developments.
 
 ## What's been done so far
 
@@ -6,7 +8,7 @@ Note: This roadmap is still work-in-progress and could be not up-to-date with th
 <summary>Research phase</summary>
 <br>
 
-- [x] research metamask
+- [x] research MetaMask
 - [x] research other open-source browser wallets/extensions
 - [x] plan and reason the work further
 </details>
@@ -58,10 +60,14 @@ Note: This roadmap is still work-in-progress and could be not up-to-date with th
 <summary>Tipping</summary>
 <br>
 
+- [ ] Oracle dispute mechanism [could later be standardized as an **AEX**] - while working on the oracle service used for the domain verification in waellet-tip smart contract, we found an issue with the trustworthiness of the information provided by the oracle. There could be malicious oracles involved and furthermore oracles not acting maliciously could be misled by network manipulation such as router/ISP DNS. We got into the issue further and decided to implement a dispute mechanism allowing other participants to start a dispute against the information presented by an oracle if they think it could be biased/forged/modified. More info and implementation details will be available in the waellet documentation. [work in progress]
+
 - [x] functionality to tip a website
 - [x] functionality to claim ownership over a website
 - [ ] tip a twitter tweet [work in progress]
-- [ ] tipping button
+- [ ] tipping button - `Pæy` & `Tip` button snippets (allowing people to embed payment and tip requests)- Develop payment and tipping code snippets and embeddable buttons that creators of digital content can embed into their webpages requesting payment or receiving donations in AE.
+- [ ] Tip with a custom token (allow tips with fungible/non-fungible tokens) - Besides aeons, the tipping functionality should also be upgraded to supporting multiple tokens such as AEX-9 compatible fungible tokens as well as non-fungible tokens for its operation.
+- [ ] AENS tipping support
 </details>
 
 <details closed>
@@ -101,5 +107,24 @@ Oracles as first-objects in the protocol layer are one of the unique features th
 - [ ] key allowances
 - [ ] multi factor auth
 - [ ] batch transactions
-- [ ] integration with WeiDex - depends if they are ready till then.*
+</details>
+
+<details closed>
+<summary>Interoperability</summary>
+<br>
+
+Interface for integration with decentralized exchanges. 
+We plan to evolve waellet to be more compatible with different standards in order to acquire deeper interoperability with different blockchain networks, making it a one-stop wallet for every blockchain operation.
+
+- [ ] integration with [WeiDex](https://weidex.market).
+</details>
+
+<details>
+<summary>UI/UX Improvements</summary>
+<br>
+
+- [ ] Coloring scheme
+- [ ] Components customization
+- [ ] Gernerally better user experience
+- [ ] Port to desktop app (electron)
 </details>
