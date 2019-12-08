@@ -58,7 +58,7 @@ Note: The roadmap is still work-in-progress and could be not up-to-date with the
 
 ## Planned and working on
 
-<details closed>
+<details open>
 <summary>Aepps integration</summary>
 <br>
 
@@ -73,9 +73,7 @@ Note: The roadmap is still work-in-progress and could be not up-to-date with the
 - [ ] Modules
 </details>
 
-
-
-<details closed>
+<details open>
 <summary>AENS</summary>
 <br>
 
@@ -91,7 +89,7 @@ Note: The roadmap is still work-in-progress and could be not up-to-date with the
 - [ ] Sub AENS names support - AENS will also give the ability to use sub-names in the future (similar to sub-domains), so we will develop an interface for using them (such as assigning them to address/contract/oracle, etc.)
 </details>
 
-<details closed>
+<details open>
 <summary>Fungible tokens</summary>
 <br>
 
@@ -109,7 +107,7 @@ Deployment of a mint/burn-able tokens (or any other from the extensions - see ae
 - [ ] extract FT logic to library for reuse
 </details>
 
-<details closed>
+<details open>
 <summary>Tipping</summary>
 <br>
 
@@ -123,7 +121,7 @@ Deployment of a mint/burn-able tokens (or any other from the extensions - see ae
 - [ ] AENS tipping support
 </details>
 
-<details closed>
+<details open>
 <summary>State channels</summary>
 <br>
 
@@ -137,7 +135,7 @@ Deployment of a mint/burn-able tokens (or any other from the extensions - see ae
          
 </details>
 
-<details closed>
+<details open>
 <summary>Oracles</summary>
 <br>
 
@@ -150,7 +148,7 @@ Oracles as first-objects in the protocol layer are one of the unique features th
 - [ ] Contract-based oracle rating registry - We want to develop a smart contract-based rating board where every user of an oracle can provide feedback.
 </details>
 
-<details closed>
+<details open>
 <summary>Governance Voting integration</summary>
 <br>
 
@@ -158,7 +156,7 @@ Oracles as first-objects in the protocol layer are one of the unique features th
 - [ ] Voting delegations - The emergence of these governance votings will require more time to be spent casting votes and making decisions by the users, so this will allow for the user to delegate their vote to somebody else to do this on their behalf.
 </details>
 
-<details closed>
+<details open>
 <summary>Generalized accounts (GA)</summary>
 <br>
 
@@ -169,7 +167,7 @@ Oracles as first-objects in the protocol layer are one of the unique features th
 
 ## Further down the road
 
-<details closed>
+<details open>
 <summary>More future improvements</summary>
 <br>
 
@@ -179,7 +177,7 @@ Oracles as first-objects in the protocol layer are one of the unique features th
 - [ ] batch transactions
 </details>
 
-<details closed>
+<details open>
 <summary>Interoperability</summary>
 <br>
 
@@ -189,7 +187,7 @@ We plan to evolve waellet to be more compatible with different standards in orde
 - [ ] integration with [WeiDex](https://weidex.market).
 </details>
 
-<details>
+<details open>
 <summary>UI/UX Improvements</summary>
 <br>
 
