@@ -199,7 +199,7 @@ Aepp
   address: "Deployed contract address",
   method: "Contract method",
   params: [],
-  options: { amount: 0.01 }
+  options: { amount: 1000000000000000000 }
 })
 .then(result => console.log(result))
 ```
