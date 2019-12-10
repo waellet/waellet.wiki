@@ -168,6 +168,13 @@ Oracles as first-objects in the protocol layer are one of the unique features th
 ## Further down the road
 
 <details open>
+<summary>Security audit</summary>
+<br>
+
+We need to pass through a security audit and fix the security findings if any.
+</details>
+
+<details open>
 <summary>More future improvements</summary>
 <br>
 
