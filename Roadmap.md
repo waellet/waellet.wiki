@@ -104,7 +104,8 @@ Deployment of a mint/burn-able tokens (or any other from the extensions - see ae
 - [x] add a token from address
 - [x] add a token to the FT registry contract
 - [ ] interface for customizing extensions
-- [ ] extract FT logic to library for reuse
+- [x] extract FT logic to library for reuse
+- [ ] simplifying the token deployment
 </details>
 
 <details open>
