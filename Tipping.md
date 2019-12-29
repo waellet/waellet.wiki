@@ -42,5 +42,6 @@ One of the features waellet allows is sending value to any URL on the web. This 
 ![image](https://user-images.githubusercontent.com/13139371/71557470-61370480-2a4f-11ea-91b9-f4edf358ec45.png)
 ![image](https://user-images.githubusercontent.com/13139371/71557498-a65b3680-2a4f-11ea-8dc9-2358644ec4ef.png)
 
+![image](https://user-images.githubusercontent.com/13139371/71557520-defb1000-2a4f-11ea-84c0-f756f6619b6f.png)
 
 ### Claim
