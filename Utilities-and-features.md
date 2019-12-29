@@ -42,4 +42,8 @@ We use [@aeternity/aepp-sdk/es/ae/universal](https://github.com/aeternity/aepp-s
 
 
 # Tip website
-This feature allows the user to send given amount of tokens to website owner. When tip page is opened the url of the visited page is passed to `claim` method of the [Waellet Tipping Contract](https://github.com/waellet/waellet-contracts/blob/master/contracts/waellet-tip.aes). Sending the selected tip is also a call to the [Waellet Tipping Contract](https://github.com/waellet/waellet-contracts/blob/master/contracts/waellet-tip.aes)
+This feature allows the user to send a given amount of tokens to the website owner. When the tip page is opened the URL of the visited page is passed to the `claim` method of the [Waellet Tipping Contract](https://github.com/waellet/waellet-contracts/blob/master/contracts/waellet-tip.aes). Sending the selected tip is also a call to the [Waellet Tipping Contract](https://github.com/waellet/waellet-contracts/blob/master/contracts/waellet-tip.aes)
+
+
+
+
