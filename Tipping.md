@@ -37,12 +37,15 @@ One of the features waellet allows is sending value to any URL on the web. This 
 Waellet is calling the tip jar smart contract's methods in order to provide this decentralized (semi-trusted) value transferring in a simple manner as possible.
 
 When user wants to send value to a given URL the `tip()` method is being called passing the given value, URL and optionally a note:
+
 ```sophia
   payable stateful entrypoint tip (url: string, note: option(string)) : unit =
     put(state{ tips[(url, size(url))] = new_tip(url, note),
                tips_flat[url = 0] @ n = n + 1 })
     Chain.event(TipReceived(Call.caller, Call.value, url))
 ```
+
+When a user wants to claim
 
 ### Tip
 
