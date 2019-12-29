@@ -34,9 +34,27 @@ One of the features waellet allows is sending value to any URL on the web. This 
 
 ## Workflow
 
+Waellet is calling the tip jar smart contract's methods in order to provide this decentralized (semi-trusted) value transferring in a simple manner as possible.
+
+When user wants to send value to a given URL the `tip()` method is being called passing the given value, URL and optionally a note:
+```sophia
+  payable stateful entrypoint tip (url: string, note: option(string)) : unit =
+    put(state{ tips[(url, size(url))] = new_tip(url, note),
+               tips_flat[url = 0] @ n = n + 1 })
+    Chain.event(TipReceived(Call.caller, Call.value, url))
+```
+
 ### Tip
 
+
+
+
+In order to send value in the form of a tip to a given URL, you need to go to the `Utilities > Tip website` and scroll to the `Send a tip` section.
+
 ![image](https://user-images.githubusercontent.com/13139371/71557447-043b4e80-2a4f-11ea-9314-6936b6283fd6.png)
+
+Add the amount that you want to send and optionally put a tip-note in the text field.
+
 ![image](https://user-images.githubusercontent.com/13139371/71557454-259c3a80-2a4f-11ea-927f-be648d2178cf.png)
 
 ![image](https://user-images.githubusercontent.com/13139371/71557470-61370480-2a4f-11ea-91b9-f4edf358ec45.png)
