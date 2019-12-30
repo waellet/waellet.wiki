@@ -66,3 +66,9 @@ Add the amount that you want to send and optionally put a tip-note in the text f
 ![image](https://user-images.githubusercontent.com/13139371/71557520-defb1000-2a4f-11ea-84c0-f756f6619b6f.png)
 
 ### Claim
+
+In order to claim tips for certain URL one needs to provide public key somewhere in the DOM of the page for this URL.
+
+The waellet extension will verify whether a public key is present there and if it is matching the current logged account making the Claim button active.
+
+The Claim button is initiating a contract call to the tipping contract's `claim()` method - which will verify and transfer the tips value.
