@@ -43,9 +43,6 @@ When user wants to send value to a given URL the `tip()` method is being called 
     put(state{ tips[(url, size(url))] = new_tip(url, note),
                tips_flat[url = 0] @ n = n + 1 })
     Chain.event(TipReceived(Call.caller, Call.value, url))
-```
-
-When a user wants to claim
 
 ### Tip
 
