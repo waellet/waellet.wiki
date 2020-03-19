@@ -14,9 +14,9 @@ const NODE_URL = 'https://sdk-testnet.aepps.com'
 const COMPILER_URL = 'https://latest.compiler.aepps.com' 
 let publicKey
 let balance
-
+let client
 (async function () {
-  const client = await RpcAepp({
+  client = await RpcAepp({
     name: 'AEPP',
     nodes: [{ name: 'Testnet', instance: await Node({ url: NODE_URL, internalUrl: NODE_URL }) }],
     compilerUrl: COMPILER_URL,
@@ -60,5 +60,20 @@ async function scanForWallets () {
   detector = await WalletDetector({ connection: scannerConnection })
   // Start scanning
   detector.scan(handleWallets.bind(this))
+}
+```
+
+### Connect to wallet
+```js
+async function connectToWallet (wallet) {
+  // Connect to the wallet using wallet connection object
+  // At this line sdk will send connection request to the wallet and waiting for response
+  await client.connectToWallet(await wallet.getConnection())
+  // After connection established we can subscribe for accounts
+  const accounts = await client.subscribeAddress('subscribe', 'connected')
+  // Now we have list of available account and we can get the selected account just using usual SDK interface
+  const selectedAccountAddress = await client.address()
+  // In `client.rpcClient` you can find all information regarding to connected waellet
+  const walletName = client.rpcClient.info.name
 }
 ```
