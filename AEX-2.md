@@ -1,0 +1,1 @@
+# Connect your Aepp with wallet extension using AEX-2
