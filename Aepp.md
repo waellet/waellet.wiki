@@ -1,3 +1,4 @@
+[Will be soon deprecated in favor of [AEX2](https://github.com/aeternity/AEXs/blob/master/AEXS/aex-2.md) RPC communication]
 When a webpage is opened the extension is injecting an `Aepp` object in it. Using this object, you can communicate with the extension - send AE, calling contract methods, etc
 In order for a webpage (assuming but not limited to decentralized application) wants to interact with the waellet extension it needs to perform 2 steps.
 
