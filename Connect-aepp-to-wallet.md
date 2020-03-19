@@ -35,3 +35,30 @@ let balance
   await scanForWallets()
 })()
 ```
+
+### Sstart looking for available wallets
+```js
+import WalletDetector from '@aeternity/aepp-sdk/es/utils/aepp-wallet-communication/wallet-detector'
+
+async function scanForWallets () {
+  let detector
+  const handleWallets = async function ({ wallets, newWallet }) {
+    newWallet = newWallet || Object.values(wallets)[0]
+    // ask if you want to connect
+    if (confirm(`Do you want to connect to wallet ${newWallet.name}`)) {
+      // Stop scanning wallets
+      detector.stopScan()
+      // Connect to wallet
+      await connectToWallet(newWallet)
+    }
+  }
+  // Create connection object for WalletDetector
+  const scannerConnection = await BrowserWindowMessageConnection({
+    connectionInfo: { id: 'spy' }
+  })
+  // Initialize WalletDetector 
+  detector = await WalletDetector({ connection: scannerConnection })
+  // Start scanning
+  detector.scan(handleWallets.bind(this))
+}
+```
